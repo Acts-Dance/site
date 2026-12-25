@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icone-192.png">
+<link rel="apple-touch-icon" href="/img/icone-180.png">
+<meta name="theme-color" content="#000000">
 <title>ACTS — Contemporary dance school in Paris</title>
 <!-- seo -->
 <meta name="description" content="ACTS, a private higher education institution in Paris: a three-year programme to become a choreographic artist. Classical ballet, Graham technique, contemporary dance, research and creation. Admissions, fees, online application.">
@@ -25,8 +29,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "ACTS — École de danse contemporaine de Paris", "alternateName": "ACTS", "url": "https://www.acts-dance.com/", "logo": "https://www.acts-dance.com/img/logo-noir.png", "image": "https://www.acts-dance.com/img/og.jpg", "email": "contact@acts-dance.com", "foundingDate": "2013-09", "sameAs": ["https://www.instagram.com/acts_paris/"], "address": {"@type": "PostalAddress", "streetAddress": "134B, rue de Saint-Guirec, Ploumanac'h", "postalCode": "22700", "addressLocality": "Perros-Guirec", "addressCountry": "FR"}, "location": {"@type": "Place", "name": "micadanses", "address": {"@type": "PostalAddress", "streetAddress": "15, rue Geoffroy l'Asnier", "postalCode": "75004", "addressLocality": "Paris", "addressCountry": "FR"}}, "inLanguage": "en"}</script>
 <!-- /seo -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/syne-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Syne';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/syne-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Syne';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/syne-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
 <style>
 :root{color-scheme:dark;--red:#962015;--red2:#EE7B6E;--ink:#fff;--bg:#000;--soft:#B9B9C0;--paper:#fff;--paperInk:#000;--ease:cubic-bezier(.2,.7,.1,1)}
 *{box-sizing:border-box;min-width:0}
@@ -44,8 +48,8 @@ p{margin:0 0 .9em;max-width:62ch}a{color:inherit}
 
 <style>
 .bar{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#000}
-.bar .brand img{height:70px;width:auto;display:block}
-@media(min-width:900px){.bar .brand img{height:84px}}
+.bar .brand img{height:80px;width:auto;display:block}
+@media(min-width:900px){.bar .brand img{height:110px}}
 .bar .sp{flex:1}
 .pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1.5px solid #fff;border-radius:999px;font:700 15px/1 Arial,Helvetica,sans-serif;color:#fff;text-decoration:none;background:transparent;cursor:pointer}
 .pill.red{background:var(--red);border-color:var(--red)}
@@ -80,7 +84,7 @@ body.menu .mb i:nth-child(1){transform:translateY(8px) rotate(45deg)}body.menu .
 </header>
 
 <style>
-#menu{position:fixed;inset:0;z-index:25;background:var(--red);color:#fff;padding:96px max(6vw,20px) 32px;overflow:auto;clip-path:inset(0 0 100% 0);transition:clip-path .55s var(--ease);visibility:hidden}
+#menu{position:fixed;inset:0;z-index:25;background:var(--red);color:#fff;padding:106px max(6vw,20px) 32px;overflow:auto;clip-path:inset(0 0 100% 0);transition:clip-path .55s var(--ease);visibility:hidden}
 body.menu #menu{clip-path:inset(0 0 0 0);visibility:visible}
 #menu .hd{font-size:13px;letter-spacing:.04em;color:#ffffffc0;margin:0 0 14px;border-bottom:1px solid #ffffff55;padding-bottom:10px;max-width:none}
 #menu ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
@@ -120,6 +124,8 @@ body.menu #menu li{opacity:1;transform:none}
 <style>
 .view[hidden]{display:none}
 .tab{position:relative;min-height:100svh;scroll-snap-align:start;display:grid;align-content:end;overflow:hidden;padding:124px max(6vw,20px) 64px}
+/* en-tête plus haut sur ordinateur (logo agrandi) : le menu et le haut des tableaux descendent d'autant */
+@media(min-width:900px){#menu{padding-top:136px}}
 .tab.mid{align-content:center}
 .tab .bg{position:absolute;inset:0;margin:0;z-index:0}
 .tab .bg img{width:100%;height:100%;object-fit:cover;object-position:var(--fx,50%) var(--fy,50%);transform:scale(1.08) translateX(var(--dx,3%));transition:transform 1.6s var(--ease);will-change:transform}
@@ -143,7 +149,7 @@ body.menu #menu li{opacity:1;transform:none}
 .tab.paper .pill{color:#000;border-color:#000}.tab.paper .pill.red{color:#fff;border-color:var(--red)}
 .tab.red .pill.red{background:#fff;color:var(--red);border-color:#fff}
 @media(min-width:900px){
- .tab{padding:120px 6vw 80px}
+ .tab{padding:146px 6vw 80px}
  .tab.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:center;gap:5vw}
  .tab.split .bg{position:relative;inset:auto;height:72vh;grid-column:2;grid-row:1}
  .tab.split .bg::after{display:none}
@@ -257,7 +263,7 @@ body.menu #menu li{opacity:1;transform:none}
 <section class="view" data-view="accueil" data-title="ACTS">
 
  <div class="tab hero" style="--fx:50%;--fy:40%;--dx:0%">
-  <figure class="bg"><img src="../img/hero.jpg" alt="Two dancers balancing, one supported on the other's hands, against a black background" fetchpriority="high"></figure>
+  <figure class="bg"><img src="../img/hero.jpg" srcset="../img/w/hero-640.webp 640w, ../img/w/hero-1010.webp 1010w" sizes="(orientation: portrait) 180vh, 100vw" alt="Two dancers balancing, one supported on the other's hands, against a black background" fetchpriority="high"></figure>
   <div class="txt">
    <p class="kick ph">Private higher education institution</p>
    <h1 class="ph">Becoming a choreographic artist</h1>
@@ -276,7 +282,7 @@ body.menu #menu li{opacity:1;transform:none}
  </div>
 
  <div class="tab" style="--fx:60%;--fy:45%">
-  <figure class="bg"><img src="../img/elan.jpg" alt="A group of dancers moving in unison, arms raised"></figure>
+  <figure class="bg"><img src="../img/elan.jpg" srcset="../img/w/elan-640.webp 640w, ../img/w/elan-1024.webp 1024w, ../img/w/elan-1440.webp 1440w" sizes="(orientation: portrait) 180vh, 100vw" alt="A group of dancers moving in unison, arms raised"></figure>
   <div class="txt">
    <p class="big ph">At ACTS, <br>you don't just come to learn <br>to dance well.</p>
    <p class="ph">You come to discover what your own body has to say, and to learn how to say it. <br>Technique is the foundation of this research, not its goal.</p>
@@ -290,10 +296,10 @@ body.menu #menu li{opacity:1;transform:none}
   </div>
   <div class="hwrap ph" data-g>
    <div class="hs" tabindex="0" aria-label="Our vision, four strands">
-    <article class="card" style="--fx:40%;--fy:30%"><img src="../img/chercher.jpg" alt="Students in discussion, hands in motion" loading="lazy"><div class="in"><h3>Research</h3><p>Asking real questions about the body, movement and the artist's place in society. Understanding what you dance: dance history, analysis of works, reflection. Theory always starts from what is experienced in the studio.</p></div></article>
-    <article class="card" style="--fx:36%;--fy:60%"><img src="../img/creer.jpg" alt="Silhouettes of dancers in front of a lit stone wall" loading="lazy"><div class="in"><h3>Create</h3><p>Workshops where you search for your own language, <br>beyond&nbsp;“beautiful dancing”, all the way to creating your own piece: <br>the personal artistic project (PAP), performed in public.</p></div></article>
-    <article class="card" style="--fx:62%;--fy:40%"><img src="../img/dialogue.jpg" alt="Three dancers in contact, one lifted by the other two" loading="lazy"><div class="in"><h3>Bringing practice and theory together</h3><p>In the third year, the personal research project (TEP) and the PAP answer each other: <br>you research, you try things out in the studio, you reflect on what you have found. <br>This back-and-forth is what makes an artist.</p></div></article>
-    <article class="card solid" style="--fx:40%;--fy:55%"><img src="../img/socle.jpg" alt="Technique class in the studio, in black and white" loading="lazy"><div class="in"><h3>Building on a foundation</h3><p>Every morning, demanding technique classes: <br>classical ballet, Graham technique and contemporary dance <br>grounded in physicality and artistic presence. <br>An available, versatile body, at the service of creation.</p></div></article>
+    <article class="card" style="--fx:40%;--fy:30%"><img src="../img/chercher.jpg" srcset="../img/w/chercher-640.webp 640w, ../img/w/chercher-1024.webp 1024w, ../img/w/chercher-1440.webp 1440w" sizes="(min-width: 1200px) 32vw, (min-width: 900px) 46vw, 84vw" alt="Students in discussion, hands in motion" loading="lazy"><div class="in"><h3>Research</h3><p>Asking real questions about the body, movement and the artist's place in society. Understanding what you dance: dance history, analysis of works, reflection. Theory always starts from what is experienced in the studio.</p></div></article>
+    <article class="card" style="--fx:36%;--fy:60%"><img src="../img/creer.jpg" srcset="../img/w/creer-640.webp 640w, ../img/w/creer-1024.webp 1024w, ../img/w/creer-1440.webp 1440w" sizes="(min-width: 1200px) 32vw, (min-width: 900px) 46vw, 84vw" alt="Silhouettes of dancers in front of a lit stone wall" loading="lazy"><div class="in"><h3>Create</h3><p>Workshops where you search for your own language, <br>beyond&nbsp;“beautiful dancing”, all the way to creating your own piece: <br>the personal artistic project (PAP), performed in public.</p></div></article>
+    <article class="card" style="--fx:62%;--fy:40%"><img src="../img/dialogue.jpg" srcset="../img/w/dialogue-640.webp 640w, ../img/w/dialogue-1024.webp 1024w, ../img/w/dialogue-1440.webp 1440w" sizes="(min-width: 1200px) 32vw, (min-width: 900px) 46vw, 84vw" alt="Three dancers in contact, one lifted by the other two" loading="lazy"><div class="in"><h3>Bringing practice and theory together</h3><p>In the third year, the personal research project (TEP) and the PAP answer each other: <br>you research, you try things out in the studio, you reflect on what you have found. <br>This back-and-forth is what makes an artist.</p></div></article>
+    <article class="card solid" style="--fx:40%;--fy:55%"><img src="../img/socle.jpg" srcset="../img/w/socle-640.webp 640w, ../img/w/socle-1024.webp 1024w, ../img/w/socle-1440.webp 1440w" sizes="(min-width: 1200px) 32vw, (min-width: 900px) 46vw, 84vw" alt="Technique class in the studio, in black and white" loading="lazy"><div class="in"><h3>Building on a foundation</h3><p>Every morning, demanding technique classes: <br>classical ballet, Graham technique and contemporary dance <br>grounded in physicality and artistic presence. <br>An available, versatile body, at the service of creation.</p></div></article>
    </div>
    <div class="hctl"><button data-p aria-label="Previous">←</button><div class="dots"></div><button data-n aria-label="Next">→</button></div>
   </div>
@@ -317,10 +323,10 @@ body.menu #menu li{opacity:1;transform:none}
   </div>
   <div class="hwrap ph" data-g>
    <div class="hs" tabindex="0" aria-label="Why choose ACTS, four reasons">
-    <article class="card" style="--fx:50%;--fy:60%"><img src="../img/trois.jpg" alt="A class lined up facing the studio wall" loading="lazy"><div class="in"><h3>Three techniques, one school</h3><p>Classical ballet, Graham technique and contemporary dance are taught by working artists.</p></div></article>
-    <article class="card" style="--fx:42%;--fy:50%"><img src="../img/pres.jpg" alt="A teacher guiding a student's movement" loading="lazy"><div class="in"><h3>Close support for every dancer</h3><p>Deliberately small year groups, individual tutoring and a one-to-one review every semester to take stock of your progress.</p></div></article>
-    <article class="card" style="--fx:50%;--fy:50%"><img src="../img/scene.jpg" alt="A group of dancers intertwined in a circle of light" loading="lazy"><div class="in"><h3>On stage straight away</h3><p>Regular public performances from the first year, notably at the Regard du Cygne, and a personal artistic project from the second year.</p></div></article>
-    <article class="card solid" style="--fx:55%;--fy:45%"><img src="../img/inter.jpg" alt="A duo of dancers in extension, legs raised" loading="lazy"><div class="in"><h3>An international outlook</h3><p>Placements with our partners: the Balettakademien in Stockholm, the Duncan Centre in Prague and the TAM school in Milan...</p></div></article>
+    <article class="card" style="--fx:50%;--fy:60%"><img src="../img/trois.jpg" srcset="../img/w/trois-640.webp 640w, ../img/w/trois-1024.webp 1024w, ../img/w/trois-1440.webp 1440w" sizes="(min-width: 1200px) 32vw, (min-width: 900px) 46vw, 84vw" alt="A class lined up facing the studio wall" loading="lazy"><div class="in"><h3>Three techniques, one school</h3><p>Classical ballet, Graham technique and contemporary dance are taught by working artists.</p></div></article>
+    <article class="card" style="--fx:42%;--fy:50%"><img src="../img/pres.jpg" srcset="../img/w/pres-640.webp 640w, ../img/w/pres-1024.webp 1024w, ../img/w/pres-1440.webp 1440w" sizes="(min-width: 1200px) 32vw, (min-width: 900px) 46vw, 84vw" alt="A teacher guiding a student's movement" loading="lazy"><div class="in"><h3>Close support for every dancer</h3><p>Deliberately small year groups, individual tutoring and a one-to-one review every semester to take stock of your progress.</p></div></article>
+    <article class="card" style="--fx:50%;--fy:50%"><img src="../img/scene.jpg" srcset="../img/w/scene-640.webp 640w, ../img/w/scene-1024.webp 1024w, ../img/w/scene-1440.webp 1440w" sizes="(min-width: 1200px) 32vw, (min-width: 900px) 46vw, 84vw" alt="A group of dancers intertwined in a circle of light" loading="lazy"><div class="in"><h3>On stage straight away</h3><p>Regular public performances from the first year, notably at the Regard du Cygne, and a personal artistic project from the second year.</p></div></article>
+    <article class="card solid" style="--fx:55%;--fy:45%"><img src="../img/inter.jpg" srcset="../img/w/inter-640.webp 640w, ../img/w/inter-1024.webp 1024w, ../img/w/inter-1440.webp 1440w" sizes="(min-width: 1200px) 32vw, (min-width: 900px) 46vw, 84vw" alt="A duo of dancers in extension, legs raised" loading="lazy"><div class="in"><h3>An international outlook</h3><p>Placements with our partners: the Balettakademien in Stockholm, the Duncan Centre in Prague and the TAM school in Milan...</p></div></article>
    </div>
    <div class="hctl"><button data-p aria-label="Previous">←</button><div class="dots"></div><button data-n aria-label="Next">→</button></div>
   </div>
@@ -334,16 +340,16 @@ body.menu #menu li{opacity:1;transform:none}
   </div>
   <div class="hwrap ph" data-g>
    <div class="hs" tabindex="0" aria-label="The three years">
-    <article class="card" style="--fx:60%;--fy:50%"><img src="../img/esc1.jpg" alt="Dancers on the floor in the studio" loading="lazy"><div class="in"><h3>ESC1 — The fundamentals</h3><p>Classical, Graham and contemporary techniques, choreographic writing, dance culture and theory.</p></div></article>
-    <article class="card" style="--fx:35%;--fy:50%"><img src="../img/esc2.jpg" alt="Choreographic workshop, four dancers composing" loading="lazy"><div class="in"><h3>ESC2 — The artistic project</h3><p>Deeper technical work and a first personal artistic project (PAP), developed in the choreographic workshop.</p></div></article>
-    <article class="card solid" style="--fx:45%;--fy:55%"><img src="../img/esc3.jpg" alt="A dancer performing a solo, watched by a jury" loading="lazy"><div class="in"><h3>ESC3 — Entering the profession</h3><p>Personal research project (TEP), personal artistic project, company placement and presentation before a jury.</p></div></article>
+    <article class="card" style="--fx:60%;--fy:50%"><img src="../img/esc1.jpg" srcset="../img/w/esc1-640.webp 640w, ../img/w/esc1-1024.webp 1024w, ../img/w/esc1-1440.webp 1440w" sizes="(min-width: 1200px) 32vw, (min-width: 900px) 46vw, 84vw" alt="Dancers on the floor in the studio" loading="lazy"><div class="in"><h3>ESC1 — The fundamentals</h3><p>Classical, Graham and contemporary techniques, choreographic writing, dance culture and theory.</p></div></article>
+    <article class="card" style="--fx:35%;--fy:50%"><img src="../img/esc2.jpg" srcset="../img/w/esc2-640.webp 640w, ../img/w/esc2-1024.webp 1024w, ../img/w/esc2-1440.webp 1440w" sizes="(min-width: 1200px) 32vw, (min-width: 900px) 46vw, 84vw" alt="Choreographic workshop, four dancers composing" loading="lazy"><div class="in"><h3>ESC2 — The artistic project</h3><p>Deeper technical work and a first personal artistic project (PAP), developed in the choreographic workshop.</p></div></article>
+    <article class="card solid" style="--fx:45%;--fy:55%"><img src="../img/esc3.jpg" srcset="../img/w/esc3-640.webp 640w, ../img/w/esc3-1024.webp 1024w, ../img/w/esc3-1440.webp 1440w" sizes="(min-width: 1200px) 32vw, (min-width: 900px) 46vw, 84vw" alt="A dancer performing a solo, watched by a jury" loading="lazy"><div class="in"><h3>ESC3 — Entering the profession</h3><p>Personal research project (TEP), personal artistic project, company placement and presentation before a jury.</p></div></article>
    </div>
    <div class="hctl"><button data-p aria-label="Previous">←</button><div class="dots"></div><button data-n aria-label="Next">→</button></div>
   </div>
  </div>
 
  <div class="tab" style="--fx:55%;--fy:45%">
-  <figure class="bg"><img src="../img/audition.jpg" alt="A row of dancers leaning forward, reflected in the floor" loading="lazy"></figure>
+  <figure class="bg"><img src="../img/audition.jpg" srcset="../img/w/audition-640.webp 640w, ../img/w/audition-1024.webp 1024w, ../img/w/audition-1440.webp 1440w" sizes="(orientation: portrait) 180vh, 100vw" alt="A row of dancers leaning forward, reflected in the floor" loading="lazy"></figure>
   <div class="txt">
    <p class="kick ph">Admissions</p>
    <h2 class="ph">Auditions open every year from 1 January</h2>
@@ -451,7 +457,7 @@ if(matchMedia('(pointer:coarse)').matches){setTimeout(()=>hint.classList.add('on
 @media(min-width:900px) and (max-width:1199px){.card{flex-basis:calc((100% - 14px)/2.15)}}
 @media(max-width:360px){
  h2{font-size:25px}p.big{font-size:24px}
- .bar .brand img{height:56px}.bar .pill{padding:0 11px;font-size:14px}.lg>button{width:40px}
+ .bar .brand img{height:64px}.bar .pill{padding:0 11px;font-size:14px}.lg>button{width:40px}
  .txt a[href^="mailto:"]{font-size:19px!important}
 }
 @media(max-width:340px){
