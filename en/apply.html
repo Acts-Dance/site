@@ -53,22 +53,31 @@ p{margin:0 0 .9em;max-width:62ch}a{color:inherit}
 body.menu .mb i:nth-child(1){transform:translateY(8px) rotate(45deg)}body.menu .mb i:nth-child(2){opacity:0}body.menu .mb i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
 </style>
 <style id="lgcss">
-.lg{position:relative}
-.lg>button{width:48px;padding:0}
-.fl{display:block;width:26px;height:17px;border-radius:2px;box-shadow:0 0 0 1px #ffffff66}
-.lgm{position:absolute;right:0;top:calc(100% + 8px);background:#000;border:1px solid #ffffff38;border-radius:14px;padding:6px;min-width:170px;display:grid;gap:2px;z-index:40}
-.lgm[hidden]{display:none}
-.lgm a{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 12px;border-radius:10px;color:#fff;text-decoration:none;font:700 15px/1 Arial,Helvetica,sans-serif}
-.lgm a:hover,.lgm a:focus-visible{background:var(--red)}
-.lgm a[aria-current]{opacity:.55;pointer-events:none}
-@media (max-width:420px){.bar .pill{padding:0 13px}.lg>button{width:44px}}
+/* en-tête : à droite, les boutons, et dessous les trois drapeaux et Instagram, toujours visibles */
+.bar .hx{display:flex;flex-direction:column;align-items:flex-end;gap:2px;flex-shrink:0}
+.bar .hx1{display:flex;align-items:center;gap:10px}
+.bar .hx2{display:flex;align-items:center;gap:2px;height:24px}
+.lg{display:flex;align-items:center;gap:2px}
+.lg a,.bar .ig{display:grid;place-items:center;width:32px;height:24px;border-radius:5px;color:#fff;text-decoration:none}
+.fl{display:block;width:22px;height:15px;border-radius:2px;box-shadow:0 0 0 1px #ffffff66}
+.lg a[aria-current] .fl{box-shadow:0 0 0 2px #fff}
+.lg a:not([aria-current]):hover .fl,.lg a:focus-visible .fl{box-shadow:0 0 0 2px var(--red)}
+.bar .ig svg{display:block;width:19px;height:19px}
+.bar .ig:hover,.bar .ig:focus-visible{color:var(--red)}
+.bar .hx2 .sep{width:1px;height:14px;background:#ffffff59;margin:0 4px}
+.bar .brand{flex-shrink:0}
+@media(max-width:380px){.bar .hx1{gap:6px}}
+@media(min-width:900px){.bar .hx2{height:28px}.lg a,.bar .ig{width:38px;height:28px}.fl{width:26px;height:17px}.bar .ig svg{width:22px;height:22px}}
 </style>
 <header class="bar">
  <a class="brand" href="./" aria-label="ACTS, home"><img src="../img/logo-noir.png" alt="ACTS — École de danse contemporaine de Paris"></a>
  <span class="sp"></span>
- <div class="lg"><button class="pill" id="lgbtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lgm" aria-label="Language: English. Choose another language"><svg class="fl" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="uks1"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="ukt1"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uks1)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukt1)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg></button><div class="lgm" id="lgm" hidden><a href="../candidater.html" data-f="../candidater.html" hreflang="fr" lang="fr"><svg class="fl" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg>Français</a><a href="apply.html" data-f="apply.html" hreflang="en" lang="en" aria-current="true"><svg class="fl" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="uks3"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="ukt3"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uks3)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukt3)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg>English</a><a href="../it/candidatura.html" data-f="../it/candidatura.html" hreflang="it" lang="it"><svg class="fl" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></svg>Italiano</a></div></div>
+ <div class="hx"><div class="hx1">
+ 
+ 
  <a class="pill red" href="apply.html">Apply</a>
  <button class="pill mb" id="mb" aria-label="Open the menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+ </div><div class="hx2"><nav class="lg" id="lgm" aria-label="Language"><a href="../candidater.html" data-f="../candidater.html" hreflang="fr" lang="fr" aria-label="Français" title="Français"><svg class="fl" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg></a><a href="apply.html" data-f="apply.html" hreflang="en" lang="en" aria-label="English" title="English" aria-current="true"><svg class="fl" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="uks3"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="ukt3"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uks3)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukt3)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg></a><a href="../it/candidatura.html" data-f="../it/candidatura.html" hreflang="it" lang="it" aria-label="Italiano" title="Italiano"><svg class="fl" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></svg></a></nav><span class="sep" aria-hidden="true"></span><a class="ig" href="https://www.instagram.com/acts_paris/" target="_blank" rel="noopener" aria-label="ACTS on Instagram" title="ACTS on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg></a></div></div>
 </header>
 
 <style>
@@ -377,11 +386,7 @@ if(matchMedia('(pointer:coarse)').matches){setTimeout(()=>hint.classList.add('on
 }
 </style>
 <script>
-{const b=document.getElementById('lgbtn'),m=document.getElementById('lgm');
-const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o)};
-b.onclick=e=>{e.stopPropagation();set(m.hidden)};
-addEventListener('click',e=>{if(!e.target.closest('.lg'))set(false)});
-addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+{const m=document.getElementById('lgm');
 const keep=()=>m.querySelectorAll('a').forEach(a=>{a.href=a.dataset.f+(location.hash||'')});
 keep();addEventListener('hashchange',keep);}
 </script>

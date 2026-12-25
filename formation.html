@@ -53,22 +53,31 @@ p{margin:0 0 .9em;max-width:62ch}a{color:inherit}
 body.menu .mb i:nth-child(1){transform:translateY(8px) rotate(45deg)}body.menu .mb i:nth-child(2){opacity:0}body.menu .mb i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
 </style>
 <style id="lgcss">
-.lg{position:relative}
-.lg>button{width:48px;padding:0}
-.fl{display:block;width:26px;height:17px;border-radius:2px;box-shadow:0 0 0 1px #ffffff66}
-.lgm{position:absolute;right:0;top:calc(100% + 8px);background:#000;border:1px solid #ffffff38;border-radius:14px;padding:6px;min-width:170px;display:grid;gap:2px;z-index:40}
-.lgm[hidden]{display:none}
-.lgm a{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 12px;border-radius:10px;color:#fff;text-decoration:none;font:700 15px/1 Arial,Helvetica,sans-serif}
-.lgm a:hover,.lgm a:focus-visible{background:var(--red)}
-.lgm a[aria-current]{opacity:.55;pointer-events:none}
-@media (max-width:420px){.bar .pill{padding:0 13px}.lg>button{width:44px}}
+/* en-tête : à droite, les boutons, et dessous les trois drapeaux et Instagram, toujours visibles */
+.bar .hx{display:flex;flex-direction:column;align-items:flex-end;gap:2px;flex-shrink:0}
+.bar .hx1{display:flex;align-items:center;gap:10px}
+.bar .hx2{display:flex;align-items:center;gap:2px;height:24px}
+.lg{display:flex;align-items:center;gap:2px}
+.lg a,.bar .ig{display:grid;place-items:center;width:32px;height:24px;border-radius:5px;color:#fff;text-decoration:none}
+.fl{display:block;width:22px;height:15px;border-radius:2px;box-shadow:0 0 0 1px #ffffff66}
+.lg a[aria-current] .fl{box-shadow:0 0 0 2px #fff}
+.lg a:not([aria-current]):hover .fl,.lg a:focus-visible .fl{box-shadow:0 0 0 2px var(--red)}
+.bar .ig svg{display:block;width:19px;height:19px}
+.bar .ig:hover,.bar .ig:focus-visible{color:var(--red)}
+.bar .hx2 .sep{width:1px;height:14px;background:#ffffff59;margin:0 4px}
+.bar .brand{flex-shrink:0}
+@media(max-width:380px){.bar .hx1{gap:6px}}
+@media(min-width:900px){.bar .hx2{height:28px}.lg a,.bar .ig{width:38px;height:28px}.fl{width:26px;height:17px}.bar .ig svg{width:22px;height:22px}}
 </style>
 <header class="bar">
  <a class="brand" href="./" aria-label="ACTS, accueil"><img src="img/logo-noir.png" alt="ACTS — École de danse contemporaine de Paris"></a>
  <span class="sp"></span>
- <div class="lg"><button class="pill" id="lgbtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lgm" aria-label="Langue : français. Choisir une autre langue"><svg class="fl" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg></button><div class="lgm" id="lgm" hidden><a href="formation.html" data-f="formation.html" hreflang="fr" lang="fr" aria-current="true"><svg class="fl" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg>Français</a><a href="en/programme.html" data-f="en/programme.html" hreflang="en" lang="en"><svg class="fl" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="uks3"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="ukt3"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uks3)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukt3)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg>English</a><a href="it/formazione.html" data-f="it/formazione.html" hreflang="it" lang="it"><svg class="fl" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></svg>Italiano</a></div></div>
+ <div class="hx"><div class="hx1">
+ 
+ 
  <a class="pill red" href="candidater.html">Candidater</a>
  <button class="pill mb" id="mb" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+ </div><div class="hx2"><nav class="lg" id="lgm" aria-label="Langue"><a href="formation.html" data-f="formation.html" hreflang="fr" lang="fr" aria-label="Français" title="Français" aria-current="true"><svg class="fl" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg></a><a href="en/programme.html" data-f="en/programme.html" hreflang="en" lang="en" aria-label="English" title="English"><svg class="fl" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="uks3"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="ukt3"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uks3)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukt3)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg></a><a href="it/formazione.html" data-f="it/formazione.html" hreflang="it" lang="it" aria-label="Italiano" title="Italiano"><svg class="fl" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></svg></a></nav><span class="sep" aria-hidden="true"></span><a class="ig" href="https://www.instagram.com/acts_paris/" target="_blank" rel="noopener" aria-label="ACTS sur Instagram" title="ACTS sur Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg></a></div></div>
 </header>
 
 <style>
@@ -261,9 +270,9 @@ body.menu #menu li{opacity:1;transform:none}
 
  <div class="tab mid paper">
   <div class="txt">
-   <p class="big ph">De septembre à fin mai ou début juin.</p>
+   <p class="big ph">De septembre à début juin.</p>
    <p class="ph">Selon le calendrier de l'année. Les cours ont lieu du lundi au vendredi, de 9 h à 13 h.</p>
-   <p class="ph soft">Le baccalauréat ou un diplôme équivalent de fin d'études secondaires est requis. Le cursus complet, les crédits et les modalités d'évaluation sont fixés par le règlement des études.</p>
+   <p class="ph soft">Le baccalauréat ou un diplôme équivalent de fin d'études secondaires est requis pour l'admission. Le cursus complet, les crédits et les modalités d'évaluation sont fixés par le <b>règlement des études</b>.</p>
   </div>
  </div>
 
@@ -274,11 +283,11 @@ body.menu #menu li{opacity:1;transform:none}
    <ul class="ue ph" id="ue">
     <li><b>UE001</b><div><strong>Danse contemporaine / Technique Graham</strong><span>Cours technique régulier / examens techniques en décembre et mai.</span></div></li>
     <li><b>UE002</b><div><strong>Danse classique</strong><span>Barre et milieu / examens techniques en décembre et mai.</span></div></li>
-    <li><b>UE003</b><div><strong>Danse contemporaine / Composition</strong><span>Physicalité, présence artistique et composition ; examens techniques en décembre et mai.</span></div></li>
+    <li><b>UE003</b><div><strong>Danse contemporaine / Écriture chorégraphique</strong><span>Physicalité, présence artistique et composition ; examens techniques en décembre et mai.</span></div></li>
     <li><b>UE010</b><div><strong>Culture et théorie chorégraphique</strong><span>Histoire philosophique de l'Art (ESC1)<br>Corporéités &amp; Praxis (ESC2/ESC3)</span></div></li>
-    <li><b>UE011</b><div><strong>Travail d'étude personnel (TEP)</strong><span>Initiation à la recherche &amp; méthodologie (ESC2/ESC3)</span></div></li>
-    <li><b>UE020</b><div><strong>Atelier chorégraphique</strong><span>Écriture, composition et improvisation<br>Premiers projets personnels (ESC2)</span></div></li>
-    <li><b>UE021</b><div><strong>Projet artistique personnel (PAP)</strong><span>Création d'une œuvre &amp; note artistique.<br>Soutenance publique devant jury (ESC3)</span></div></li>
+    <li><b>UE011</b><div><strong>Travail d'étude personnel (TEP)</strong><span>Initiation à la recherche universitaire &amp; méthodologie (ESC2/ESC3)</span></div></li>
+    <li><b>UE020</b><div><strong>Atelier chorégraphique</strong><span>Écriture, composition, improvisation<br>Premiers projets personnels (ESC2)</span></div></li>
+    <li><b>UE021</b><div><strong>Projet artistique personnel (PAP - ESC3)</strong><span>Création d'une œuvre &amp; note artistique.<br>Soutenance publique devant jury</span></div></li>
     <li><b>UE022</b><div><strong>Stages / Mobilité extérieure</strong><span>Stage chez un partenaire pédagogique (ESC2)<br>Stage en compagnie (ESC3)<br>Rapports de stage</span></div></li>
    </ul>
   </div>
@@ -291,9 +300,9 @@ body.menu #menu li{opacity:1;transform:none}
   </div>
   <div class="hwrap ph" data-g>
    <div class="hs" tabindex="0" aria-label="Une saison, quatre temps">
-    <article class="card" style="--fx:60%;--fy:50%"><img src="img/ue.jpg" alt="Un professeur montre une direction aux étudiants" loading="lazy"><div class="in"><h3>Semaines de cours</h3><p>Chaque matin, cours techniques de classique, de technique Graham et de contemporain, ateliers chorégraphiques, et une journée consacrée à la théorie.</p></div></article>
-    <article class="card" style="--fx:50%;--fy:50%"><img src="img/elan.jpg" alt="Danseuses lancées dans le même élan" loading="lazy"><div class="in"><h3>Résidences d'artistes</h3><p>Des semaines intensives avec des chorégraphes et artistes en résidence. En 2026-2027 : Theo Samsworth, Resodancer, Yael Ben Ezer, Kevin Berriche, ainsi qu'Adrien Martins et Lou-Ann Mercure.</p></div></article>
-    <article class="card" style="--fx:36%;--fy:60%"><img src="img/creer.jpg" alt="Silhouettes devant un mur de pierre" loading="lazy"><div class="in"><h3>Semaines de création</h3><p>Une semaine Graham à la rentrée, des semaines consacrées aux projets personnels et un travail de création collective autour du <em>Sacre du printemps</em>.</p></div></article>
+    <article class="card" style="--fx:60%;--fy:50%"><img src="img/ue.jpg" alt="Un professeur montre une direction aux étudiants" loading="lazy"><div class="in"><h3>Semaines de cours réguliers</h3><p>Cours techniques de classique, de technique Graham ou de contemporain, ateliers chorégraphiques, et une matinée consacrée à la théorie.</p></div></article>
+    <article class="card" style="--fx:50%;--fy:50%"><img src="img/elan.jpg" alt="Danseuses lancées dans le même élan" loading="lazy"><div class="in"><h3>Résidences d'artistes</h3><p>Des semaines intensives avec des chorégraphes et artistes en résidence. <br>En 2026-2027 : Theo Samsworth, Resodancer, Yael Ben Ezer, Kevin Berriche, ainsi qu'Adrien Martins et Lou-Ann Mercure.</p></div></article>
+    <article class="card" style="--fx:36%;--fy:60%"><img src="img/creer.jpg" alt="Silhouettes devant un mur de pierre" loading="lazy"><div class="in"><h3>Semaines de création (PAP)</h3><p>Des semaines consacrées aux projets personnels et un travail de création collective.</p></div></article>
     <article class="card solid" style="--fx:50%;--fy:50%"><img src="img/scene.jpg" alt="Danseurs dans un cercle de lumière" loading="lazy"><div class="in"><h3>Présentations publiques</h3><p>Plusieurs rendez-vous dans l'année sur le plateau du Regard du Cygne, où les étudiants montrent leur travail au public.</p></div></article>
    </div>
    <div class="hctl"><button data-p aria-label="Précédent">←</button><div class="dots"></div><button data-n aria-label="Suivant">→</button></div>
@@ -313,19 +322,19 @@ body.menu #menu li{opacity:1;transform:none}
   <div class="hwrap ph" data-g style="margin-top:0">
    <div class="hs" tabindex="0" aria-label="TEP et PAP">
     <article class="card"><div class="in"><h3>Le TEP</h3><p>Le travail d'étude personnel est une initiation à la recherche. Encadré par un directeur de TEP, avec un cahier des charges et au moins quatre rendez-vous de suivi, l'étudiant mène une enquête sur une question qui le concerne en tant qu'artiste : œuvres, lectures, entretiens et observation de son propre projet. Il le soutient devant un jury en fin de 3e année.</p></div></article>
-    <article class="card solid"><div class="in"><h3>Le PAP</h3><p>Le projet artistique personnel aboutit à une pièce chorégraphique présentée en public. Il part d'une vraie question artistique, et non d'un simple thème, et d'une hypothèse sur ce que les corps vont faire pour la mettre à l'épreuve. Préparé en atelier dès la 2e année, il est présenté devant un jury en fin de 3e année.</p></div></article>
+    <article class="card solid"><div class="in"><h3>Le PAP</h3><p>Le projet artistique personnel aboutit à une pièce chorégraphique présentée en public. Il part d'une vraie question artistique, et non d'un simple thème, et d'une hypothèse sur ce que les corps vont faire pour la mettre à l'épreuve. Abordé en atelier dès la 2e année, il est présenté devant un jury en fin de 3e année.</p></div></article>
    </div>
    <div class="hctl"><button data-p aria-label="Précédent">←</button><div class="dots"></div><button data-n aria-label="Suivant">→</button></div>
   </div>
-  <p class="ph" style="margin-top:20px">C'est cette articulation qui fait de l'étudiant un artiste capable de penser et de défendre sa propre démarche.</p>
+  <p class="ph" style="margin-top:20px">C'est cette articulation qui fait de l'étudiant un jeune artiste capable de penser, analyser et défendre sa propre démarche.</p>
  </div>
 
  <div class="tab mid red">
   <div class="txt">
    <h2 class="ph">Évaluation</h2>
-   <p class="ph">L'évaluation repose avant tout sur le contrôle continu : participation, assiduité, progression et qualité du travail, avec au moins deux évaluations par semestre. En danse (UE001 à UE003), il intègre des examens techniques en décembre et en mai. S'y ajoutent des travaux rédigés et des projets artistiques. Chaque unité d'enseignement validée donne droit à des crédits ECTS.</p>
-   <p class="ph">Chaque semestre, l'étudiant reçoit un relevé détaillé de ses crédits et des appréciations de ses professeurs, lors d'un entretien individuel.</p>
-   <p class="ph">En fin de 3e année, l'étudiant présente son travail d'étude personnel et son projet artistique personnel devant un jury.</p>
+   <p class="ph">L'évaluation repose avant tout sur le contrôle continu : participation, assiduité, progression et qualité du travail, avec au moins deux évaluations par semestre. En danse (UE001 à UE003), il intègre des examens techniques en décembre et en mai. S'y ajoutent des travaux rédigés et des projets artistiques. Chaque unité d'enseignement validée donne droit à des crédits ECTS précisés dans le <b>règlement des études</b>.</p>
+   <p class="ph">Chaque semestre, l'étudiant reçoit un relevé détaillé de ses crédits et des appréciations de ses professeurs. Des entretiens individuels sont disponibles.</p>
+   <p class="ph">En fin de 3e année, l'étudiant présente son travail d'étude personnel et son projet artistique personnel devant un jury avec des professionnels extérieurs à l'école.</p>
    <p class="ph" style="color:#ffffffd6">Les études durent normalement six semestres ; un seul redoublement est autorisé sur l'ensemble du cursus. L'étudiant qui a validé les 120 crédits des deux premières années peut obtenir, à sa demande, un certificat d'études chorégraphiques.</p>
   </div>
  </div>
@@ -334,7 +343,7 @@ body.menu #menu li{opacity:1;transform:none}
   <div class="txt">
    <h2 class="ph">Stages et mobilité</h2>
    <p class="ph">Les stages relèvent de l'UE022. En 2e année, l'étudiant effectue au moins un stage de deux semaines chez un partenaire de ACTS ; en 3e année, au moins un stage de deux semaines en compagnie. Chaque stage fait l'objet d'une convention signée avant son début et d'un rapport évalué.</p>
-   <p class="ph soft">Nos écoles partenaires : la Balettakademien de Stockholm, le Duncan Centre de Prague et l'école TAM de Milan.</p>
+   <p class="ph soft">Nos écoles partenaires : la Balettakademien de Stockholm, le Duncan Centre de Prague et l'école TAM de Milan...</p>
    <div class="row ph"><a class="pill red" href="candidater.html">Candidater</a><a class="pill" href="scolarite.html">Scolarité et frais</a></div>
    <a class="next ph" href="equipe.html"><span>Rubrique suivante</span><b>Équipe →</b></a>
   </div>
@@ -447,11 +456,7 @@ if(matchMedia('(pointer:coarse)').matches){setTimeout(()=>hint.classList.add('on
 }
 </style>
 <script>
-{const b=document.getElementById('lgbtn'),m=document.getElementById('lgm');
-const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o)};
-b.onclick=e=>{e.stopPropagation();set(m.hidden)};
-addEventListener('click',e=>{if(!e.target.closest('.lg'))set(false)});
-addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+{const m=document.getElementById('lgm');
 const keep=()=>m.querySelectorAll('a').forEach(a=>{a.href=a.dataset.f+(location.hash||'')});
 keep();addEventListener('hashchange',keep);}
 </script>
