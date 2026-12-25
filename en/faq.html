@@ -102,12 +102,13 @@ body.menu #menu li{opacity:1;transform:none}
   <li style="--i:1"><a href="school.html" data-v="ecole"><b>The school</b><span>the vision, the management</span></a></li>
   <li style="--i:2"><a href="programme.html" data-v="formation"><b>Programme</b><span>the three-year programme</span></a></li>
   <li style="--i:3"><a href="faculty.html" data-v="equipe"><b>Faculty</b><span>the teachers</span></a></li>
-  <li style="--i:4"><a href="admissions.html" data-v="admission"><b>Admissions</b><span>the entrance examination, the steps</span></a></li>
-  <li style="--i:5"><a href="auditions.html" data-v="audition"><b>Auditions 2027</b><span>Paris and Milan</span></a></li>
-  <li style="--i:6"><a href="fees.html" data-v="scolarite"><b>Fees and student life</b><span>calendar, fees, grants</span></a></li>
-  <li style="--i:7"><a href="apply.html" data-v="candidater"><b>Apply</b><span>the form</span></a></li>
-  <li style="--i:8"><a href="faq.html" data-v="faq"><b>FAQ</b><span>your questions</span></a></li>
-  <li style="--i:9"><a href="contact.html" data-v="contact"><b>Contact</b><span>find us</span></a></li>
+  <li style="--i:4"><a href="traces.html" data-v="traces"><b>Traces</b><span>the ACTS videos</span></a></li>
+  <li style="--i:5"><a href="admissions.html" data-v="admission"><b>Admissions</b><span>the entrance examination, the steps</span></a></li>
+  <li style="--i:6"><a href="auditions.html" data-v="audition"><b>Auditions 2027</b><span>Paris and Milan</span></a></li>
+  <li style="--i:7"><a href="fees.html" data-v="scolarite"><b>Fees and student life</b><span>calendar, fees, grants</span></a></li>
+  <li style="--i:8"><a href="apply.html" data-v="candidater"><b>Apply</b><span>the form</span></a></li>
+  <li style="--i:9"><a href="faq.html" data-v="faq"><b>FAQ</b><span>your questions</span></a></li>
+  <li style="--i:10"><a href="contact.html" data-v="contact"><b>Contact</b><span>find us</span></a></li>
  </ol>
 </nav>
 
@@ -348,7 +349,7 @@ $('#menu').addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)}
 
 /* rideau entre deux pages : chaque rubrique est une page à part */
 const cur=$('#curtain'),ct=$('#ctitle');
-const PAGES={"accueil": "./", "ecole": "school.html", "formation": "programme.html", "equipe": "faculty.html", "admission": "admissions.html", "audition": "auditions.html", "scolarite": "fees.html", "candidater": "apply.html", "faq": "faq.html", "contact": "contact.html", "mentions": "legal-notice.html"},TITLES={"accueil": "ACTS", "ecole": "The school", "formation": "Programme", "equipe": "Faculty", "admission": "Admissions", "audition": "Auditions 2027", "scolarite": "Fees and student life", "candidater": "Apply", "faq": "FAQ", "contact": "Contact", "mentions": "Legal notice"},HERE='faq';
+const PAGES={"accueil": "./", "ecole": "school.html", "formation": "programme.html", "equipe": "faculty.html", "traces": "traces.html", "admission": "admissions.html", "audition": "auditions.html", "scolarite": "fees.html", "candidater": "apply.html", "faq": "faq.html", "contact": "contact.html", "mentions": "legal-notice.html"},TITLES={"accueil": "ACTS", "ecole": "The school", "formation": "Programme", "equipe": "Faculty", "traces": "Traces", "admission": "Admissions", "audition": "Auditions 2027", "scolarite": "Fees and student life", "candidater": "Apply", "faq": "FAQ", "contact": "Contact", "mentions": "Legal notice"},HERE='faq';
 $$('#prog a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===HERE));
 {const f=document.querySelector('.view .tab');f&&f.classList.add('on');}
 const goTo=(url,t)=>{if(reduce){location.href=url;return}try{sessionStorage.setItem('acts-curtain',t||'')}catch(e){}ct.textContent=t||'';cur.className='in';setTimeout(()=>{location.href=url},430)};

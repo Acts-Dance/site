@@ -97,6 +97,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/equipe.html"/>
   </url>
   <url>
+    <loc>https://www.acts-dance.com/traces.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/traces.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/traces.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/tracce.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/traces.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/en/traces.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/traces.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/traces.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/tracce.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/traces.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/it/tracce.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/traces.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/traces.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/tracce.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/traces.html"/>
+  </url>
+  <url>
     <loc>https://www.acts-dance.com/admission.html</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/admission.html"/>

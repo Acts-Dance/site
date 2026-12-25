@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icone-192.png">
+<link rel="apple-touch-icon" href="/img/icone-180.png">
+<meta name="theme-color" content="#000000">
+<title>Traces — ACTS, École de danse contemporaine de Paris</title>
+<!-- seo -->
+<meta name="description" content="Traces : les vidéos de ACTS. Projets artistiques personnels, pièces sur scène, vidéo-danse, autoportraits, résidences et journal dansé du confinement.">
+<link rel="canonical" href="https://www.acts-dance.com/traces.html">
+<link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/traces.html">
+<link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/traces.html">
+<link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/tracce.html">
+<link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/traces.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ACTS">
+<meta property="og:title" content="Traces — ACTS, École de danse contemporaine de Paris">
+<meta property="og:description" content="Traces : les vidéos de ACTS. Projets artistiques personnels, pièces sur scène, vidéo-danse, autoportraits, résidences et journal dansé du confinement.">
+<meta property="og:url" content="https://www.acts-dance.com/traces.html">
+<meta property="og:image" content="https://www.acts-dance.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /seo -->
+<link rel="preload" href="/fonts/syne-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Syne';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/syne-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Syne';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/syne-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
+<style>
+:root{color-scheme:dark;--red:#962015;--red2:#fff;--ink:#fff;--bg:#000;--soft:#B9B9C0;--paper:#fff;--paperInk:#000;--ease:cubic-bezier(.2,.7,.1,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-snap-type:y proximity;scroll-padding-top:0;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Arial,Helvetica,sans-serif;overflow-x:clip}
+body{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:normal;word-break:normal}.nw{white-space:nowrap}
+h1,h2,h3{font-family:"Syne",Arial,Helvetica,sans-serif;font-weight:500;line-height:1.05;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(40px,10vw,84px)}@media(max-width:340px){h1{font-size:30px}}h2{font-size:clamp(32px,7.4vw,58px)}h3{font-size:clamp(22px,4.6vw,30px)}
+p{margin:0 0 .9em;max-width:62ch}a{color:inherit}
+:focus-visible{outline:3px solid var(--red2);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#000}
+.bar .brand img{height:80px;width:auto;display:block}
+@media(min-width:900px){.bar .brand img{height:110px}}
+.bar .sp{flex:1}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1.5px solid #fff;border-radius:999px;font:700 15px/1 Arial,Helvetica,sans-serif;color:#fff;text-decoration:none;background:transparent;cursor:pointer}
+.pill.red{background:var(--red);border-color:var(--red)}
+.mb{width:48px;padding:0;gap:0;flex-direction:column}
+.mb i{display:block;width:20px;height:2px;background:#fff;margin:3px 0;transition:transform .35s var(--ease),opacity .2s}
+body.menu .mb i:nth-child(1){transform:translateY(8px) rotate(45deg)}body.menu .mb i:nth-child(2){opacity:0}body.menu .mb i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+</style>
+<style id="lgcss">
+/* en-tête : à droite, les boutons, et dessous les trois drapeaux et Instagram, toujours visibles */
+.bar .hx{display:flex;flex-direction:column;align-items:flex-end;gap:2px;flex-shrink:0}
+.bar .hx1{display:flex;align-items:center;gap:10px}
+.bar .hx2{display:flex;align-items:center;gap:2px;height:24px}
+.lg{display:flex;align-items:center;gap:2px}
+.lg a,.bar .ig{display:grid;place-items:center;width:32px;height:24px;border-radius:5px;color:#fff;text-decoration:none}
+.fl{display:block;width:22px;height:15px;border-radius:2px;box-shadow:0 0 0 1px #ffffff66}
+.lg a[aria-current] .fl{box-shadow:0 0 0 2px #fff}
+.lg a:not([aria-current]):hover .fl,.lg a:focus-visible .fl{box-shadow:0 0 0 2px var(--red)}
+.bar .ig svg{display:block;width:19px;height:19px}
+.bar .ig:hover,.bar .ig:focus-visible{color:var(--red)}
+.bar .hx2 .sep{width:1px;height:14px;background:#ffffff59;margin:0 4px}
+.bar .brand{flex-shrink:0}
+@media(max-width:380px){.bar .hx1{gap:6px}}
+@media(min-width:900px){.bar .hx2{height:28px}.lg a,.bar .ig{width:38px;height:28px}.fl{width:26px;height:17px}.bar .ig svg{width:22px;height:22px}}
+</style>
+<header class="bar">
+ <a class="brand" href="./" aria-label="ACTS, accueil"><img src="img/logo-noir.png" alt="ACTS — École de danse contemporaine de Paris"></a>
+ <span class="sp"></span>
+ <div class="hx"><div class="hx1">
+ <a class="pill red" href="candidater.html">Candidater</a>
+ <button class="pill mb" id="mb" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+ </div><div class="hx2"><nav class="lg" id="lgm" aria-label="Langue"><a href="traces.html" data-f="traces.html" hreflang="fr" lang="fr" aria-label="Français" title="Français" aria-current="true"><svg class="fl" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg></a><a href="en/traces.html" data-f="en/traces.html" hreflang="en" lang="en" aria-label="English" title="English"><svg class="fl" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="uks3"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="ukt3"><path d="M30,15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uks3)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukt3)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg></a><a href="it/tracce.html" data-f="it/tracce.html" hreflang="it" lang="it" aria-label="Italiano" title="Italiano"><svg class="fl" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></svg></a></nav><span class="sep" aria-hidden="true"></span><a class="ig" href="https://www.instagram.com/acts_paris/" target="_blank" rel="noopener" aria-label="ACTS sur Instagram" title="ACTS sur Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg></a></div></div>
+</header>
+
+<style>
+#menu{position:fixed;inset:0;z-index:25;background:var(--red);color:#fff;padding:106px max(6vw,20px) 32px;overflow:auto;clip-path:inset(0 0 100% 0);transition:clip-path .55s var(--ease);visibility:hidden}
+body.menu #menu{clip-path:inset(0 0 0 0);visibility:visible}
+#menu .hd{font-size:13px;letter-spacing:.04em;color:#ffffffc0;margin:0 0 14px;border-bottom:1px solid #ffffff55;padding-bottom:10px;max-width:none}
+#menu ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+#menu li{opacity:0;transform:translateY(18px);transition:opacity .45s,transform .55s var(--ease);transition-delay:calc(var(--i)*55ms + .15s)}
+body.menu #menu li{opacity:1;transform:none}
+#menu a{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:9px 0;text-decoration:none;border-bottom:1px solid #ffffff26}
+#menu a b{font:500 clamp(30px,8vw,54px)/1.05 "Syne",Arial,sans-serif}
+#menu a span{font-size:14px;color:#ffffffc8;text-align:right}
+#menu a:hover b,#menu a[aria-current] b{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+#menu .ft{margin-top:26px;font-size:14px;color:#ffffffc8}
+</style>
+<nav id="menu" aria-label="Menu principal">
+ <p class="hd">Au programme</p>
+ <ol id="prog">
+  <li style="--i:0"><a href="./" data-v="accueil"><b>Accueil</b><span></span></a></li>
+  <li style="--i:1"><a href="ecole.html" data-v="ecole"><b>L'école</b><span>le projet, la direction</span></a></li>
+  <li style="--i:2"><a href="formation.html" data-v="formation"><b>Formation</b><span>le cursus en trois ans</span></a></li>
+  <li style="--i:3"><a href="equipe.html" data-v="equipe"><b>Équipe</b><span>les professeurs</span></a></li>
+  <li style="--i:4"><a href="traces.html" data-v="traces"><b>Traces</b><span>les vidéos de ACTS</span></a></li>
+  <li style="--i:5"><a href="admission.html" data-v="admission"><b>Admission</b><span>le concours, les étapes</span></a></li>
+  <li style="--i:6"><a href="audition.html" data-v="audition"><b>Audition 2027</b><span>Paris et Milan</span></a></li>
+  <li style="--i:7"><a href="scolarite.html" data-v="scolarite"><b>Scolarité et frais</b><span>calendrier, frais, bourses</span></a></li>
+  <li style="--i:8"><a href="candidater.html" data-v="candidater"><b>Candidater</b><span>le formulaire</span></a></li>
+  <li style="--i:9"><a href="faq.html" data-v="faq"><b>FAQ</b><span>vos questions</span></a></li>
+  <li style="--i:10"><a href="contact.html" data-v="contact"><b>Contact</b><span>nous trouver</span></a></li>
+ </ol>
+</nav>
+
+<style>
+#curtain{position:fixed;inset:0;z-index:40;background:var(--red);display:grid;place-items:center;transform:translateX(-101%);pointer-events:none}
+#curtain b{font:500 clamp(36px,9vw,80px)/1 "Syne",Arial,sans-serif;color:#fff;opacity:0;transform:translateX(-30px);transition:opacity .25s,transform .4s var(--ease)}
+#curtain.in{animation:cin .42s var(--ease) forwards}#curtain.in b{opacity:1;transform:none;transition-delay:.18s}
+#curtain.cover{transform:none}#curtain.cover b{opacity:1;transform:none;transition:none}
+#curtain.out{animation:cout .5s var(--ease) forwards}
+@keyframes cin{from{transform:translateX(-101%)}to{transform:none}}@keyframes cout{from{transform:none}to{transform:translateX(101%)}}
+</style>
+<div id="curtain" aria-hidden="true"><b id="ctitle"></b></div>
+
+<style>
+.view[hidden]{display:none}
+.tab{position:relative;min-height:100svh;scroll-snap-align:start;display:grid;align-content:end;overflow:hidden;padding:124px max(6vw,20px) 64px}
+/* en-tête plus haut sur ordinateur (logo agrandi) : le menu et le haut des tableaux descendent d'autant */
+@media(min-width:900px){#menu{padding-top:136px}}
+.tab.mid{align-content:center}
+.tab .bg{position:absolute;inset:0;margin:0;z-index:0}
+.tab .bg img{width:100%;height:100%;object-fit:cover;object-position:var(--fx,50%) var(--fy,50%);transform:scale(1.08) translateX(var(--dx,3%));transition:transform 1.6s var(--ease);will-change:transform}
+.tab.on .bg img{transform:none}
+.tab .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 30%,#000000d0 78%,#000 100%)}
+.tab.top .bg::after{background:linear-gradient(0deg,#0000 35%,#000000c8 80%)}
+.tab .txt{position:relative;z-index:1;max-width:700px}
+.tab.paper{background:var(--paper);color:var(--paperInk)}
+.tab.paper .soft{color:#55555c}
+.tab.red{background:var(--red);color:#fff}
+.soft{color:var(--soft)}
+.ph{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .9s var(--ease);transition-delay:calc(var(--i,0)*160ms + .2s)}
+.tab.on .ph{opacity:1;transform:none}
+.kick{font-size:14px;letter-spacing:.06em;color:var(--red2);margin-bottom:12px}
+.tab.paper .kick{color:var(--red)}.tab.red .kick{color:#ffffffd0}
+.big{font:500 clamp(30px,7vw,54px)/1.1 "Syne",Arial,sans-serif;max-width:18ch}
+.cue{position:absolute;z-index:2;left:50%;bottom:16px;translate:-50% 0;font-size:12px;color:#ffffffa8;display:grid;justify-items:center;gap:4px}
+.cue i{width:1px;height:26px;background:linear-gradient(#fff,#fff0);animation:cue 1.8s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.tab.paper .pill{color:#000;border-color:#000}.tab.paper .pill.red{color:#fff;border-color:var(--red)}
+.tab.red .pill.red{background:#fff;color:var(--red);border-color:#fff}
+@media(min-width:900px){
+ .tab{padding:146px 6vw 80px}
+ .tab.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:center;gap:5vw}
+ .tab.split .bg{position:relative;inset:auto;height:72vh;grid-column:2;grid-row:1}
+ .tab.split .bg::after{display:none}
+ .tab.split .txt{grid-column:1;grid-row:1}
+ .tab.hero .bg img{object-fit:contain;object-position:78% 60%}
+ .tab.hero .bg::after{background:linear-gradient(90deg,#000 0,#000a 35%,#0000 60%)}
+ .tab.hero{align-content:center}
+}
+</style>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px;margin-top:8px;max-width:900px}
+.facts b{display:block;font:500 clamp(30px,8vw,88px)/1 "Syne",Arial,sans-serif}
+.facts span{display:block;font-size:15px;margin-top:6px;color:#ffffffd6;max-width:24ch}
+@media(min-width:900px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+
+<style>
+.hwrap{position:relative;z-index:1;margin:0 calc(-1*max(6vw,20px))}
+.hs{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(6vw,20px) 8px;scrollbar-width:none;overscroll-behavior-x:contain}
+.hs::-webkit-scrollbar{display:none}
+.card{flex:0 0 84%;scroll-snap-align:center;min-width:0;background:#1a1a1a;color:#fff;display:grid;grid-template-rows:auto 1fr;border:1px solid #ffffff38;border-radius:2px;overflow:hidden}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:var(--fx,50%) var(--fy,50%);display:block}
+.card .in{padding:18px 18px 8px}
+.card h3{margin-bottom:.35em;font-size:clamp(20px,4.6vw,30px)}@media(max-width:340px){.card h3{font-size:18px}}.card p{font-size:16px}
+.card.solid{background:var(--red)}
+.tab.paper .card{background:#f2f0ee;color:#000;border-color:#0000001f}.tab.paper .card.solid{background:var(--red);color:#fff}
+.hctl{display:flex;align-items:center;gap:10px;padding:12px max(6vw,20px) 0}
+.hctl button{width:44px;height:44px;border-radius:50%;border:1.5px solid currentColor;background:none;color:inherit;font-size:18px;cursor:pointer}
+[data-g].fits .hctl{display:none}
+.dots{display:flex;gap:6px;flex:1}.dots i{height:3px;flex:1;max-width:40px;background:currentColor;opacity:.28;transition:opacity .3s}.dots i.on{opacity:1}
+@media(min-width:900px){.card{flex-basis:calc((100% - 28px)/3.15)}}
+</style>
+
+<style>
+.ue{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:0;max-width:980px}
+.ue li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:4px 14px;padding:14px 0;border-top:1px solid #0000002a}
+.ue b{font:500 18px/1.3 "Syne",Arial,sans-serif;color:var(--red)}
+.ue strong{display:block;font-weight:700;margin-bottom:2px}
+.ue span{color:#45454b;font-size:15px}
+@media(min-width:900px){.ue{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
+</style>
+
+<style>
+.next{display:flex;justify-content:space-between;align-items:center;gap:16px;text-decoration:none;border-top:1px solid #ffffff40;padding-top:18px;margin-top:24px;max-width:900px}
+.next b{font:500 clamp(28px,7vw,48px)/1.05 "Syne",Arial,sans-serif}
+.next span{font-size:14px;color:#ffffffc8}
+.foot{background:#000;color:#B9B9C0;font-size:13px;padding:26px max(6vw,20px) 34px;border-top:3px solid var(--red)}
+.foot p{max-width:none;margin:0 0 6px}.foot b{color:#fff}
+.swipehint{position:fixed;z-index:20;bottom:14px;right:14px;font-size:12px;color:#ffffffb0;background:#000a;padding:6px 10px;border-radius:999px;pointer-events:none;opacity:0;transition:opacity .6s}
+.swipehint.on{opacity:1}
+.note{font-size:12px;color:#ffffff9c;margin-top:10px}
+</style>
+
+
+<style>
+.tab.dense .bg::after{background:linear-gradient(180deg,#0000 0,#00000090 30%,#000000e8 62%,#000 100%)}
+.tab.flow{display:block;min-height:auto;scroll-snap-align:none;padding-top:72px;padding-bottom:72px}
+.tab.short{min-height:62svh}
+.brief{margin:0;display:grid;gap:0;max-width:760px}
+.brief div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 16px;padding:14px 0;border-top:1px solid #ffffff30}
+.brief dt{font:500 17px/1.35 "Syne",Arial,sans-serif;color:var(--red2)}.brief dd{margin:0}
+.facts.three{grid-template-columns:minmax(0,1fr)}.facts.three b{font-size:clamp(34px,9vw,64px)}
+@media(min-width:900px){.facts.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card .role{font-size:14px;color:var(--red2);margin:-.2em 0 .7em}.tab.paper .card .role{color:var(--red)}.card.solid .role{color:#ffffffd0}
+.card img.por{aspect-ratio:4/5;max-height:340px;filter:none}
+.card .step{font-size:13px;letter-spacing:.06em;margin:0 0 6px;opacity:.75}
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 16px}
+.person .pp{aspect-ratio:4/5;background:#f2f0ee;display:grid;place-items:center;overflow:hidden;margin-bottom:12px}
+.person .pp img{width:100%;height:100%;object-fit:cover;display:block}
+.person .pp span{font:500 38px/1 "Syne",Arial,sans-serif;color:var(--red)}
+.person .cr{font-size:12px;color:#6b6b72;margin:-6px 0 8px}.person h3{font-size:19px;margin-bottom:.25em}.person .role{font-size:13px;color:var(--red);margin:0 0 .5em}.person p{font-size:14px;line-height:1.45}
+@media(min-width:900px){.team{grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 26px}}
+.cols2{display:grid;gap:28px 6vw;max-width:1100px}.cols3{display:grid;gap:20px 4vw;margin-top:18px}
+@media(min-width:900px){.cols2{grid-template-columns:repeat(2,minmax(0,1fr))}.cols3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.check{list-style:none;margin:0 0 1.2em;padding:0}.check li{position:relative;padding:0 0 10px 22px}.check li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:2px;background:var(--red)}
+.fees{display:grid;gap:30px;max-width:1000px}.fees b{display:block;white-space:nowrap;font:500 clamp(30px,9vw,84px)/.95 "Syne",Arial,sans-serif;margin-bottom:10px}.fees p{color:#ffffffd6}
+@media(min-width:900px){.fees{grid-template-columns:repeat(2,minmax(0,1fr));gap:6vw}.fees b{font-size:clamp(36px,3.4vw,60px)}}
+.cal{list-style:none;margin:0;padding:0;border-left:2px solid var(--red);max-width:560px}
+.cal li{position:relative;padding:0 0 18px 22px;color:var(--soft);font-size:15px}.cal li::before{content:"";position:absolute;left:-7px;top:.35em;width:12px;height:12px;border-radius:50%;background:var(--red)}
+.cal b{display:block;font:500 22px/1.2 "Syne",Arial,sans-serif;color:#fff;margin-bottom:2px}
+.pill.big{min-height:54px;padding:0 26px;font-size:16px;text-align:center}
+.cand-go{max-width:760px}
+.next.dark{border-top-color:#00000030}.next.dark span{color:#55555c}
+.en{color:#6b6b72;font-size:.92em}.tab:not(.paper) .en{color:var(--soft)}
+.cf{max-width:820px;display:block}.cf fieldset{border:0;border-top:1px solid #0000002a;margin:0 0 6px;padding:22px 0 6px;min-width:0}
+.cf legend{float:left;width:100%;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red);padding:0 0 14px}.cf legend+*{clear:both}
+.cf .g2,.cf .g3{display:grid;grid-template-columns:minmax(0,1fr);gap:0 18px}
+@media(min-width:700px){.cf .g2{grid-template-columns:repeat(2,minmax(0,1fr))}.cf .g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cf label{display:grid;gap:6px;margin-bottom:14px;font-size:15px}.cf .req::after{content:" *";color:var(--red)}
+.cf input,.cf select,.cf textarea{font:inherit;font-size:16px;padding:12px;border:1px solid #00000055;background:#fff;color:#000;border-radius:2px;width:100%}
+.cf .opt{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}.cf .opt input{width:22px;height:22px;margin-top:2px;flex:none}
+.cf .hint{font-size:14px;color:#55555c}.cf .err{color:var(--red);font-size:14px}
+.tab.paper .note,.cf .note{background:#f2f0ee;color:#000;padding:14px;font-size:15px;margin-top:14px}
+.faq details{border-bottom:1px solid #ffffff30;padding:4px 0;max-width:860px}
+.faq summary{cursor:pointer;min-height:52px;display:flex;align-items:center;gap:14px;font:500 clamp(19px,4.6vw,24px)/1.25 "Syne",Arial,sans-serif;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;color:var(--red2);font:300 30px/1 Arial,sans-serif;transition:transform .35s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--soft);margin:2px 0 16px}
+.legal{max-width:none}.legal>*{max-width:860px}.legal h3{margin-top:1.3em;font-size:22px}.legal h2{font-size:32px}.legal ul{padding-left:20px}
+.foot a{color:#fff}
+</style>
+
+
+
+
+<main id="stage">
+<style id="traces-css">
+.flt{position:sticky;top:var(--barh,96px);z-index:12;display:flex;gap:8px;overflow-x:auto;padding:12px max(6vw,20px);background:#000;scrollbar-width:none}
+.flt::-webkit-scrollbar{display:none}
+.flt button{flex:none;min-height:44px;padding:0 16px;border:1.5px solid #ffffff66;border-radius:999px;background:none;color:#fff;font:700 15px/1 Arial,Helvetica,sans-serif;cursor:pointer}
+.flt button[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.mem .sea{display:grid;gap:18px 5vw;padding:44px 0;border-top:1px solid #00000030}
+.mem .sea:first-child{border-top:0;padding-top:8px}
+.mem .sea h2{font-size:clamp(28px,2.7vw,40px);line-height:1.05;margin:0 0 .35em;color:#000}
+.mem .ct p{font-size:16px;color:#45454b;margin:0;max-width:34ch}
+.tab.mem{overflow:visible}
+.vids{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 16px}
+.vid{display:block;text-decoration:none;color:inherit}
+.vid .fr{display:block;position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;margin-bottom:10px}
+.vid .fr img,.vid .sq img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1);transition:filter .5s,transform .7s var(--ease)}
+.vid:hover img,.vid:focus-visible img{filter:none}.vid:hover .fr img{transform:scale(1.03)}
+.vid .pl{position:absolute;left:10px;bottom:10px;width:34px;height:34px;border-radius:50%;background:var(--red)}
+.vid .pl::after{content:"";position:absolute;left:13px;top:10px;border-left:11px solid #fff;border-top:7px solid #0000;border-bottom:7px solid #0000}
+.vid b{display:block;font:500 clamp(17px,1.5vw,21px)/1.2 "Syne",Arial,sans-serif}
+.vid:hover b,.vid:focus-visible b{text-decoration:underline;text-underline-offset:4px}
+.vid .au{display:block;font-size:15px;line-height:1.35;margin-top:3px}.vid .ch{display:block;font-size:13px;color:var(--red);margin-top:3px}
+.io{border-top:0}.io h2{max-width:16ch}.io .lead{color:#ffffffd6;max-width:58ch}
+.mos{list-style:none;margin:26px 0 30px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px}
+.vid .sq{display:block;aspect-ratio:1;overflow:hidden;background:#111}
+.mos .au{font-size:13px;color:#ffffffc8}
+@media(min-width:700px){.mos{grid-template-columns:repeat(7,minmax(0,1fr));gap:18px 10px}}
+@media(min-width:900px){.mem .sea{grid-template-columns:minmax(220px,1.25fr) 4fr;padding:64px 0}.mem .ct{position:sticky;top:calc(var(--barh,130px) + 90px);align-self:start}.vids{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}}
+#ply{border:0;background:#000;color:#fff;padding:14px;width:min(1100px,94vw);max-width:none}#ply::backdrop{background:#000d}
+#ply .px{aspect-ratio:16/9;margin-bottom:12px}#ply iframe{width:100%;height:100%;border:0}
+.disco{position:relative;min-height:100svh;background:#000;color:#fff;overflow:hidden;display:grid;gap:10px 4vw;align-content:center;padding:calc(var(--barh,96px) + 14px) max(6vw,20px) 26px;touch-action:pan-y;scroll-snap-align:start}
+.disco canvas.spk{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.disco .tx{position:relative;z-index:3;align-self:center}
+.disco h1{margin-bottom:.3em}.disco .tx>p{color:#ffffffd6;max-width:44ch}
+.stg{position:relative;z-index:2;width:clamp(230px,calc(100svh - 408px),min(100%,430px));aspect-ratio:1;margin:0 auto;cursor:grab;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.stg:active{cursor:grabbing}
+.ball{position:absolute;inset:0}.ball canvas{position:absolute;inset:0;width:100%;height:100%}
+.ball::before{content:"";position:absolute;left:50%;top:4.5%;width:1px;height:50vh;transform:translate(-50%,-100%);background:#ffffff66}
+.zoom{position:absolute;left:50%;top:50%;width:74%;aspect-ratio:16/9;transform:translate(-50%,-50%) scale(.3);opacity:0;pointer-events:none;transition:transform .45s var(--ease),opacity .25s;border:3px solid #fff;padding:0;background:#000;overflow:hidden;cursor:pointer;z-index:4}
+.zoom img{width:100%;height:100%;object-fit:cover;display:block}.zoom.on{transform:translate(-50%,-50%);opacity:1;pointer-events:auto}
+.zoom i{position:absolute;left:12px;bottom:12px;width:46px;height:46px;border-radius:50%;background:var(--red)}.zoom i::after{content:"";position:absolute;left:18px;top:14px;border-left:15px solid #fff;border-top:9px solid #0000;border-bottom:9px solid #0000}
+.cap{min-height:5.6em;margin:8px 0 12px}.cap b{display:block;font:500 clamp(21px,2.2vw,30px)/1.15 "Syne",Arial,sans-serif}.cap span{display:block;color:#ffffffd0;margin-top:4px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px}.ctl .pill{min-height:48px}.pill[aria-pressed=true]{background:#fff;color:#000}
+.disco .sub{font:500 clamp(19px,2.1vw,30px)/1.25 "Syne",Arial,sans-serif;color:#fff;max-width:20em;margin:0 0 .8em;text-wrap:balance}
+@media(min-width:900px){.disco{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}.disco .tx{grid-column:1;grid-row:1}.stg{grid-column:2;grid-row:1;width:min(100%,calc(100svh - var(--barh,126px) - 50px),760px)}.disco h1{font-size:clamp(46px,5.4vw,84px)}}
+@media(max-width:899px){.ball::before{display:none}.disco .tx{display:contents}.disco .hd1{order:1;position:relative;z-index:3}.stg{order:2}.disco .hd2{order:3;position:relative;z-index:3}.disco .hd1 p.in{display:none}.disco h1{font-size:40px;margin:0 0 .15em}.disco .sub{margin:0}.cap{min-height:3.7em;margin:4px 0 8px}.ctl{gap:8px;flex-wrap:nowrap}.ctl .pill{padding:0 14px;font-size:14px;white-space:nowrap}.disco{gap:8px;padding-bottom:30px}}
+.vid .y{font-weight:500}
+[hidden]{display:none!important}
+.disco .yt{font-size:13px;line-height:1.4;color:#ffffffb8;margin:14px 0 0;max-width:46ch}
+#ply .pb{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:899px){.disco .yt{margin-top:8px;font-size:12px}}
+#hint{display:none}
+</style>
+<section class="view" data-view="traces" data-title="Traces">
+ <div class="disco"><canvas class="spk" aria-hidden="true"></canvas>
+  <div class="tx"><div class="hd1"><h1>Traces</h1><p class="sub">Ce que les danseurs de ACTS laissent derrière eux</p><p class="in">Chaque miroir est une vidéo : faites tourner, attrapez-en une.</p></div>
+   <div class="hd2"><div class="cap" aria-live="polite"><b></b><span></span></div>
+   <div class="ctl"><button type="button" class="pill red" id="rnd">Lancer la boule</button><button type="button" class="pill" id="go1" hidden>Regarder</button><button type="button" class="pill" id="pau" data-p="Pause" data-r="Reprendre">Pause</button></div>
+   <p class="yt">Vidéos lues par YouTube, qui peut déposer des cookies au moment de la lecture.</p></div></div>
+  <div class="stg" aria-hidden="true"><div class="ball"><canvas></canvas></div><button type="button" class="zoom" tabindex="-1"><img alt=""><i></i></button></div>
+ </div>
+ <div class="flt" role="group" aria-label="Choisir un chapitre"><button type="button" data-f="" aria-pressed="true">Tout</button><button type="button" data-f="pap" aria-pressed="false">Projets personnels</button><button type="button" data-f="sc" aria-pressed="false">Sur scène</button><button type="button" data-f="vd" aria-pressed="false">Vidéo-danse</button><button type="button" data-f="au" aria-pressed="false">Autoportraits</button><button type="button" data-f="io" aria-pressed="false">Confinement</button><button type="button" data-f="r" aria-pressed="false">Artistes en résidence</button><button type="button" data-f="p" aria-pressed="false">Professeurs</button><button type="button" data-f="v" aria-pressed="false">Vie de l&#x27;école</button></div>
+ <div class="tab flow paper mem"><section class="sea" data-k="pap"><div class="ct"><h2>Projets artistiques personnels</h2><p>La création que chaque étudiant conçoit et signe.</p></div><ul class="vids"><li><a class="vid" href="https://www.youtube.com/watch?v=zeDa2jWXDRM" data-id="zeDa2jWXDRM" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/zeDa2jWXDRM.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Khàos <span class="y">(2020)</span></b><span class="au">Giuditta Di Cataldi</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=vAGeFmByGwI" data-id="vAGeFmByGwI" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/vAGeFmByGwI.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>La manipulation <span class="y">(2020)</span></b><span class="au">Mathilde Borlée</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=rzOYfE-XklQ" data-id="rzOYfE-XklQ" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/rzOYfE-XklQ.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>La métamorphose <span class="y">(2020)</span></b><span class="au">Marie Pelisse</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=TPUAU-TS9QE" data-id="TPUAU-TS9QE" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/TPUAU-TS9QE.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Le cerf (extrait) <span class="y">(2018)</span></b><span class="au">Ahreum Han</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=O3fDZm3DYkc" data-id="O3fDZm3DYkc" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/O3fDZm3DYkc.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Macabre dance of the lunar arcane alive of night <span class="y">(2020)</span></b><span class="au">Inês De Vilhena</span></a></li></ul></section>
+<section class="sea" data-k="sc"><div class="ct"><h2>Sur scène</h2><p>Les étudiants présentent leurs pièces au public.</p></div><ul class="vids"><li><a class="vid" href="https://www.youtube.com/watch?v=CBoN5qsfdAw" data-id="CBoN5qsfdAw" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/CBoN5qsfdAw.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Clown <span class="y">(2019)</span></b><span class="au">Ahreum Han</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=mBPXASrwTEc" data-id="mBPXASrwTEc" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/mBPXASrwTEc.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Contamination <span class="y">(2019)</span></b><span class="au">Les danseurs d’ESC3</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=IO0tBNsImNM" data-id="IO0tBNsImNM" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/IO0tBNsImNM.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Il y eut un matin… <span class="y">(2019)</span></b><span class="au">Louise Breuil</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=FuRfg1yaWI8" data-id="FuRfg1yaWI8" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/FuRfg1yaWI8.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Le bateau <span class="y">(2019)</span></b><span class="au">Giuditta Di Cataldi</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=l-fgNm7Cwzc" data-id="l-fgNm7Cwzc" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/l-fgNm7Cwzc.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Tourmente <span class="y">(2019)</span></b><span class="au">Marie Pelisse</span></a></li></ul></section>
+<section class="sea" data-k="vd"><div class="ct"><h2>Vidéo-danse</h2><p>Danser pour la caméra, dans la ville ou au studio.</p></div><ul class="vids"><li><a class="vid" href="https://www.youtube.com/watch?v=6Ouaxt0v-lI" data-id="6Ouaxt0v-lI" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/6Ouaxt0v-lI.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Alessia Marino <span class="y">(2023)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=9SRtg2i7U1E" data-id="9SRtg2i7U1E" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/9SRtg2i7U1E.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Clara-Luisa Koehler <span class="y">(2024)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=FJ5-kA-Fa38" data-id="FJ5-kA-Fa38" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/FJ5-kA-Fa38.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Francesca Cerqua <span class="y">(2023)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=e2TPsIhTfD4" data-id="e2TPsIhTfD4" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/e2TPsIhTfD4.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Gaston Rousset <span class="y">(2024)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=6y5jGz7QpUk" data-id="6y5jGz7QpUk" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/6y5jGz7QpUk.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Giovanna Ferrara <span class="y">(2024)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=cvm3N_nzpuQ" data-id="cvm3N_nzpuQ" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/cvm3N_nzpuQ.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Instants <span class="y">(2018)</span></b><span class="au">Yeseul Ahn</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=yMY4CUmIHws" data-id="yMY4CUmIHws" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/yMY4CUmIHws.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Les étudiants de 2e et 3e année <span class="y">(2018)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=11exZjlmHX8" data-id="11exZjlmHX8" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/11exZjlmHX8.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Les rivières <span class="y">(2018)</span></b><span class="au">Axelle Henault</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=S-mFyuIt6BQ" data-id="S-mFyuIt6BQ" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/S-mFyuIt6BQ.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Lou-Ann Mercure <span class="y">(2023)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=yT8jlyseMlQ" data-id="yT8jlyseMlQ" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/yT8jlyseMlQ.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Lucrezia Nocita <span class="y">(2024)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=cbsEzjAfaIM" data-id="cbsEzjAfaIM" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/cbsEzjAfaIM.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Marta Bedendi <span class="y">(2024)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=dSmLANJTYeE" data-id="dSmLANJTYeE" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/dSmLANJTYeE.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Marta Lo Nigro <span class="y">(2022)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=oWutzHOxH8U" data-id="oWutzHOxH8U" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/oWutzHOxH8U.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Mey-Lynn Dichant <span class="y">(2023)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=X7wxkN2qguU" data-id="X7wxkN2qguU" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/X7wxkN2qguU.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Polina Yakovlieva <span class="y">(2023)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=6eTNcO-Tlpg" data-id="6eTNcO-Tlpg" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/6eTNcO-Tlpg.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Premier Act(e)s <span class="y">(2024)</span></b><span class="au">Lou Remlinger</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=WPkQpbZypgU" data-id="WPkQpbZypgU" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/WPkQpbZypgU.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Priscilla Kuang <span class="y">(2023)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=oUohg95u8ro" data-id="oUohg95u8ro" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/oUohg95u8ro.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Réflexions <span class="y">(2018)</span></b><span class="au">Célia Jourdan</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=C-z0hUGf6GA" data-id="C-z0hUGf6GA" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/C-z0hUGf6GA.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Roberto Pozzuto <span class="y">(2023)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=_f2yCXqXK1Q" data-id="_f2yCXqXK1Q" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/_f2yCXqXK1Q.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Sara Sabatini <span class="y">(2022)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=dgaXvVpWyKo" data-id="dgaXvVpWyKo" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/dgaXvVpWyKo.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Vitalba Zerilli <span class="y">(2022)</span></b></a></li></ul></section>
+<section class="sea" data-k="au"><div class="ct"><h2>Autoportraits</h2><p>Un solo pour se présenter.</p></div><ul class="vids"><li><a class="vid" href="https://www.youtube.com/watch?v=6IPuYOfTl_c" data-id="6IPuYOfTl_c" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/6IPuYOfTl_c.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Alice de Faveri <span class="y">(2025)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=Pl5MUZG5API" data-id="Pl5MUZG5API" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/Pl5MUZG5API.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Anastasia Senikova <span class="y">(2021)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=jVwyoPQabIs" data-id="jVwyoPQabIs" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/jVwyoPQabIs.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Annabella Aiello <span class="y">(2025)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=BIyHCO5Hzms" data-id="BIyHCO5Hzms" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/BIyHCO5Hzms.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Joana Pimentel <span class="y">(2021)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=jRXpRsVqp6Y" data-id="jRXpRsVqp6Y" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/jRXpRsVqp6Y.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Lorenzo Guerrini <span class="y">(2019)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=phQj91DCY4w" data-id="phQj91DCY4w" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/phQj91DCY4w.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Louise Breuil <span class="y">(2020)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=wOfYFAWqUeU" data-id="wOfYFAWqUeU" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/wOfYFAWqUeU.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Mariana Vaz Mora <span class="y">(2025)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=w-cJWculNdk" data-id="w-cJWculNdk" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/w-cJWculNdk.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Olga Deschamps <span class="y">(2020)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=vZS1nY-OGC4" data-id="vZS1nY-OGC4" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/vZS1nY-OGC4.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Rachele Pinzan <span class="y">(2019)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=DiZNvRzKFoY" data-id="DiZNvRzKFoY" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/DiZNvRzKFoY.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Vanessa Lumetta <span class="y">(2025)</span></b></a></li></ul></section>
+</div>
+ <div class="tab flow io" id="inout">
+  <p class="kick">Confinement · IN/OUT</p>
+  <h2>« On est fermé, mais on est quand même là ! »</h2>
+  <p class="lead">Du 19 mars au 16 mai 2020, pendant le confinement, étudiants, professeurs et direction ont continué à danser et à se filmer, une minute à la fois. IN/OUT est le journal de ces semaines.</p>
+  <ul class="mos"><li><a class="vid" href="https://www.youtube.com/watch?v=VALNLW67p-s" data-id="VALNLW67p-s" target="_blank" rel="noopener" aria-label="IN/OUT 024, Delphine Audoine (2020)"><span class="sq"><img src="img/traces/VALNLW67p-s-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Delphine Audoine (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=EuZXRK55fC4" data-id="EuZXRK55fC4" target="_blank" rel="noopener" aria-label="IN/OUT 174, Diane Magre (2020)"><span class="sq"><img src="img/traces/EuZXRK55fC4-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Diane Magre (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=wsBQca_hyNE" data-id="wsBQca_hyNE" target="_blank" rel="noopener" aria-label="IN/OUT 169, Eva Clamens (2020)"><span class="sq"><img src="img/traces/wsBQca_hyNE-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Eva Clamens (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=Byh9JNENWMw" data-id="Byh9JNENWMw" target="_blank" rel="noopener" aria-label="IN/OUT 123, Fatemeh Ghorbani (2020)"><span class="sq"><img src="img/traces/Byh9JNENWMw-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Fatemeh Ghorbani (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=q1l5mOrWC_M" data-id="q1l5mOrWC_M" target="_blank" rel="noopener" aria-label="IN/OUT 117, Federica Manciagli (2020)"><span class="sq"><img src="img/traces/q1l5mOrWC_M-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Federica Manciagli (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=hZvlvKauJds" data-id="hZvlvKauJds" target="_blank" rel="noopener" aria-label="IN/OUT 020, Frédéric Audegond (2020)"><span class="sq"><img src="img/traces/hZvlvKauJds-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Frédéric Audegond (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=5bGdm0RnRVQ" data-id="5bGdm0RnRVQ" target="_blank" rel="noopener" aria-label="IN/OUT 162, Gaia Garatti (2020)"><span class="sq"><img src="img/traces/5bGdm0RnRVQ-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Gaia Garatti (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=-dWUVPCAMjc" data-id="-dWUVPCAMjc" target="_blank" rel="noopener" aria-label="IN/OUT 151, Giorgia Anselmi (2020)"><span class="sq"><img src="img/traces/-dWUVPCAMjc-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Giorgia Anselmi (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=elmKBhr55gk" data-id="elmKBhr55gk" target="_blank" rel="noopener" aria-label="IN/OUT 147, Gustine Aléonard (2020)"><span class="sq"><img src="img/traces/elmKBhr55gk-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Gustine Aléonard (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=H7PO7tdywBQ" data-id="H7PO7tdywBQ" target="_blank" rel="noopener" aria-label="IN/OUT 065, Inês De Vilhena (2020)"><span class="sq"><img src="img/traces/H7PO7tdywBQ-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Inês De Vilhena (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=M78AtLVieg4" data-id="M78AtLVieg4" target="_blank" rel="noopener" aria-label="IN/OUT 064, Lorenzo Guerrini (2020)"><span class="sq"><img src="img/traces/M78AtLVieg4-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Lorenzo Guerrini (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=BrUugn8JPN8" data-id="BrUugn8JPN8" target="_blank" rel="noopener" aria-label="IN/OUT 019, Louise Breuil (2020)"><span class="sq"><img src="img/traces/BrUugn8JPN8-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Louise Breuil (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=3iCBQunJ_04" data-id="3iCBQunJ_04" target="_blank" rel="noopener" aria-label="IN/OUT 179, Louise Breuil (2020)"><span class="sq"><img src="img/traces/3iCBQunJ_04-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Louise Breuil (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=G4R30E7rPr8" data-id="G4R30E7rPr8" target="_blank" rel="noopener" aria-label="IN/OUT 119, Marie Pelisse (2020)"><span class="sq"><img src="img/traces/G4R30E7rPr8-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Marie Pelisse (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=n0Rq_0caa5g" data-id="n0Rq_0caa5g" target="_blank" rel="noopener" aria-label="IN/OUT 054, Mathilde Borlée (2020)"><span class="sq"><img src="img/traces/n0Rq_0caa5g-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Mathilde Borlée (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=QUDaNuzOnz4" data-id="QUDaNuzOnz4" target="_blank" rel="noopener" aria-label="IN/OUT 183, Olga Deschamps (2020)"><span class="sq"><img src="img/traces/QUDaNuzOnz4-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Olga Deschamps (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=7LXVnkgMFdY" data-id="7LXVnkgMFdY" target="_blank" rel="noopener" aria-label="IN/OUT 007, Pasqualina Noël (2020)"><span class="sq"><img src="img/traces/7LXVnkgMFdY-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Pasqualina Noël (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=pFpZDskvXn4" data-id="pFpZDskvXn4" target="_blank" rel="noopener" aria-label="IN/OUT 196, Rachele Pinzan (2020)"><span class="sq"><img src="img/traces/pFpZDskvXn4-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Rachele Pinzan (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=vpTkgS3MJOs" data-id="vpTkgS3MJOs" target="_blank" rel="noopener" aria-label="IN/OUT 202, Sanaz Ghorbani (2020)"><span class="sq"><img src="img/traces/vpTkgS3MJOs-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Sanaz Ghorbani (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=3pZpAxDHu0o" data-id="3pZpAxDHu0o" target="_blank" rel="noopener" aria-label="IN/OUT 126, Simona Testa (2020)"><span class="sq"><img src="img/traces/3pZpAxDHu0o-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Simona Testa (2020)</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=eFbGl-MHrbU" data-id="eFbGl-MHrbU" target="_blank" rel="noopener" aria-label="IN/OUT 059, Vanessa Piccioni (2020)"><span class="sq"><img src="img/traces/eFbGl-MHrbU-s.webp" alt="" loading="lazy" width="270" height="270"></span><span class="au">Vanessa Piccioni (2020)</span></a></li></ul>
+  <a class="pill" href="https://www.youtube.com/@actsparis/playlists" target="_blank" rel="noopener">Voir toute la série sur YouTube</a>
+ </div>
+ <div class="tab flow paper mem"><section class="sea" data-k="r"><div class="ct"><h2>Artistes en résidence</h2><p>Des chorégraphes invités créent ou transmettent une pièce aux étudiants.</p></div><ul class="vids"><li><a class="vid" href="https://www.youtube.com/watch?v=u0n0UUi-Fak" data-id="u0n0UUi-Fak" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/u0n0UUi-Fak.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Clan (variations) <span class="y">(2019)</span></b><span class="au">Herman Diephuis</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=0K_Lbnwsk7c" data-id="0K_Lbnwsk7c" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/0K_Lbnwsk7c.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>How can I… <span class="y">(2019)</span></b><span class="au">Ivgi &amp; Greben</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=Rtksz4iX6jg" data-id="Rtksz4iX6jg" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/Rtksz4iX6jg.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>La Cène manquante <span class="y">(2020)</span></b><span class="au">Herman Diephuis</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=2kd_WrRpYu0" data-id="2kd_WrRpYu0" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/2kd_WrRpYu0.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Lacs <span class="y">(2019)</span></b><span class="au">Yvann Alexandre</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=8zyG0-tnFGM" data-id="8zyG0-tnFGM" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/8zyG0-tnFGM.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Teaming <span class="y">(2019)</span></b><span class="au">Theo Clinkard</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=zD1aFQttjWs" data-id="zD1aFQttjWs" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/zD1aFQttjWs.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Wolves (extrait) <span class="y">(2019)</span></b><span class="au">Dana Raz</span></a></li></ul></section>
+<section class="sea" data-k="p"><div class="ct"><h2>Professeurs</h2><p>Ceux qui transmettent, filmés au studio.</p></div><ul class="vids"><li><a class="vid" href="https://www.youtube.com/watch?v=mY0lVWOA-ko" data-id="mY0lVWOA-ko" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/mY0lVWOA-ko.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Emerentienne Dubourg <span class="y">(2018)</span></b><span class="au">Culture chorégraphique</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=AxzC4WZdtTA" data-id="AxzC4WZdtTA" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/AxzC4WZdtTA.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Lola Mino <span class="y">(2018)</span></b><span class="au">Danse contemporaine</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=RpBhw8wE5bU" data-id="RpBhw8wE5bU" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/RpBhw8wE5bU.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Pasqualina Noël <span class="y">(2018)</span></b><span class="au">Danse contemporaine</span></a></li></ul></section>
+<section class="sea" data-k="v"><div class="ct"><h2>Vie de l&#x27;école</h2><p>Les cours, le quotidien, les films de saison.</p></div><ul class="vids"><li><a class="vid" href="https://www.youtube.com/watch?v=k6Be4SwMu_g" data-id="k6Be4SwMu_g" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/k6Be4SwMu_g.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>ACTS au quotidien <span class="y">(2020)</span></b><span class="au">Eva Clamens</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=6MpOiUrT0V8" data-id="6MpOiUrT0V8" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/6MpOiUrT0V8.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Cours de technique Graham, ESC1 <span class="y">(2017)</span></b><span class="au">Vanessa Piccioni, réalisation</span></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=Ela7iThTr7I" data-id="Ela7iThTr7I" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/Ela7iThTr7I.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Film de saison <span class="y">(2026-2027)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=ET8-fdb7Vqk" data-id="ET8-fdb7Vqk" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/ET8-fdb7Vqk.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Film de saison <span class="y">(2018-2019)</span></b></a></li><li><a class="vid" href="https://www.youtube.com/watch?v=mjJWKDcGcKg" data-id="mjJWKDcGcKg" target="_blank" rel="noopener"><span class="fr"><img src="img/traces/mjJWKDcGcKg.webp" alt="" loading="lazy" width="480" height="270"><span class="pl" aria-hidden="true"></span></span><b>Film de saison <span class="y">(2022-2023)</span></b></a></li></ul></section>
+
+  <a class="next dark" href="admission.html"><span>Rubrique suivante</span><b>Admission →</b></a>
+ </div>
+</section>
+<dialog id="ply" aria-label="Lecture de la vidéo"><div class="px"></div><div class="pb"><button type="button" class="pill">Fermer</button><a class="pill" href="https://www.youtube.com/@actsparis" target="_blank" rel="noopener">Voir sur YouTube</a></div></dialog>
+</main>
+
+<footer class="foot">
+ <p><b>ACTS — École de danse contemporaine de Paris</b> · contact@acts-dance.com</p>
+ <p>Établissement privé d'enseignement supérieur - <b>UAI 0755735B</b> - Déclaration Rectorat de Paris n° E13-10<br>Diplôme d'établissement, 1er cycle d'enseignement supérieur (bac+3)<br>180 ECTS, ni diplôme national ni titre RNCP · Médiateur de la consommation : CM2C, www.cm2c.net</p>
+ <p>Photos © Pasqualina Noël / ACTS · <a href="mentions-legales.html">Mentions légales</a> · <a href="https://www.instagram.com/acts_paris/" target="_blank" rel="noopener">Instagram @acts_paris</a> · <a href="https://www.facebook.com/ACTS.EcolededansecontemporainedeParis" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.youtube.com/@actsparis" target="_blank" rel="noopener">YouTube</a></p>
+</footer>
+
+<div class="swipehint" id="hint">← glisser de côté : rubrique suivante →</div>
+
+<script>
+{
+const BUILT=[...document.querySelectorAll('#prog a')].map(a=>a.dataset.v),ROUTES=[...BUILT,'mentions'];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* aucun mot coupé en fin de ligne : les mots composés et les adresses restent d'un seul tenant */
+(()=>{const re=/\S*[\p{L}\p{N}][-\u2010][\p{L}\p{N}]\S*/u,todo=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode())){if(!n.parentElement.closest('script,style,textarea,.nw')&&re.test(n.data))todo.push(n)}todo.forEach(n=>{const f=document.createDocumentFragment();n.data.split(/(\s+)/).forEach(t=>{if(!t)return;if(re.test(t)){const e=document.createElement('span');e.className='nw';e.textContent=t;f.appendChild(e)}else f.appendChild(document.createTextNode(t))});if(/flex|grid/.test(getComputedStyle(n.parentElement).display)){const b=document.createElement('span');b.appendChild(f);n.replaceWith(b)}else n.replaceWith(f)})})();
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+
+
+
+/* phrases : délai d'entrée par tableau */
+$$('.tab').forEach(t=>t.querySelectorAll('.ph').forEach((e,i)=>e.style.setProperty('--i',i)));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.3});
+$$('.tab').forEach(t=>io.observe(t));
+
+/* galeries : glisser de côté */
+$$('[data-g]').forEach(g=>{
+ const hs=g.querySelector('.hs'),cards=[...hs.children],dots=g.querySelector('.dots');
+ dots.innerHTML=cards.map(()=>'<i></i>').join('');
+ const ds=[...dots.children];
+ const cur=()=>{if(hs.scrollLeft<8)return 0;if(hs.scrollLeft+hs.clientWidth>=hs.scrollWidth-8)return cards.length-1;let b=0,bd=1e9;const c=hs.scrollLeft+hs.clientWidth/2;cards.forEach((k,i)=>{const d=Math.abs(k.offsetLeft+k.offsetWidth/2-c);if(d<bd){bd=d;b=i}});return b};
+ const paint=()=>{const c=cur();ds.forEach((d,i)=>d.classList.toggle('on',i===c))};
+ const step=d=>{const k=cards[1]||cards[0];const st=k.offsetWidth+(parseFloat(getComputedStyle(hs).columnGap)||0);hs.scrollBy({left:d*st,behavior:reduce?'auto':'smooth'})};
+ g.querySelector('[data-p]').onclick=()=>step(-1);
+ g.querySelector('[data-n]').onclick=()=>step(1);
+ hs.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+ const fit=()=>g.classList.toggle('fits',hs.scrollWidth<=hs.clientWidth+2);new ResizeObserver(fit).observe(hs);
+ hs.addEventListener('scroll',()=>requestAnimationFrame(paint),{passive:true});paint();
+});
+
+/* menu plein écran */
+const mb=$('#mb');
+const setMenu=o=>{document.body.classList.toggle('menu',o);mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')};
+mb.onclick=()=>setMenu(!document.body.classList.contains('menu'));
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+$('#menu').addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+
+/* rideau entre deux pages : chaque rubrique est une page à part */
+const cur=$('#curtain'),ct=$('#ctitle');
+const PAGES={"accueil": "./", "ecole": "ecole.html", "formation": "formation.html", "equipe": "equipe.html", "traces": "traces.html", "admission": "admission.html", "audition": "audition.html", "scolarite": "scolarite.html", "candidater": "candidater.html", "faq": "faq.html", "contact": "contact.html", "mentions": "mentions-legales.html"},TITLES={"accueil": "ACTS", "ecole": "L'école", "formation": "Formation", "equipe": "Équipe", "traces": "Traces", "admission": "Admission", "audition": "Audition 2027", "scolarite": "Scolarité et frais", "candidater": "Candidater", "faq": "FAQ", "contact": "Contact", "mentions": "Mentions légales"},HERE='traces';
+$$('#prog a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===HERE));
+{const f=document.querySelector('.view .tab');f&&f.classList.add('on');}
+const goTo=(url,t)=>{if(reduce){location.href=url;return}try{sessionStorage.setItem('acts-curtain',t||'')}catch(e){}ct.textContent=t||'';cur.className='in';setTimeout(()=>{location.href=url},430)};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;const u=new URL(a.href,location.href);if(u.origin!==location.origin)return;const v=Object.keys(PAGES).find(k=>new URL(PAGES[k],location.href).pathname===u.pathname);if(!v)return;e.preventDefault();if(v===HERE){scrollTo({top:0,behavior:reduce?'auto':'smooth'});return}goTo(u.href,TITLES[v])});
+try{const t=sessionStorage.getItem('acts-curtain');if(t!==null){sessionStorage.removeItem('acts-curtain');if(!reduce){ct.textContent=t;cur.className='cover';requestAnimationFrame(()=>requestAnimationFrame(()=>{cur.className='out';setTimeout(()=>{cur.className=''},520)}))}}}catch(e){}
+/* anciennes adresses en #rubrique */
+{const h=location.hash.slice(1);if(h&&PAGES[h]&&h!==HERE)location.replace(PAGES[h]);}
+
+
+
+/* glisser de côté sur la page : rubrique précédente ou suivante */
+let sx=0,sy=0,st=0,ok=false;
+addEventListener('touchstart',e=>{const t=e.touches[0];sx=t.clientX;sy=t.clientY;st=Date.now();ok=!e.target.closest('.hs,#menu,form,details')},{passive:true});
+addEventListener('touchend',e=>{if(!ok)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
+ if(Math.abs(dx)>80&&Math.abs(dx)>2.2*Math.abs(dy)&&Date.now()-st<700){
+  const i=BUILT.indexOf(HERE),j=dx<0?i+1:i-1;
+  if(j>=0&&j<BUILT.length)goTo(PAGES[BUILT[j]],TITLES[BUILT[j]]);
+ }},{passive:true});
+const hint=$('#hint');
+if(matchMedia('(pointer:coarse)').matches){setTimeout(()=>hint.classList.add('on'),2200);setTimeout(()=>hint.classList.remove('on'),6200)}
+}
+</script>
+<style id="nocut-css">
+/* aucun mot coupé : tailles ajustées pour que chaque mot tienne dans sa case */
+.bar .pill{flex-shrink:0}
+#menu a{flex-wrap:wrap}#menu a b{flex-shrink:0}#menu a span{flex:1 1 9em}
+.pill.big{max-width:100%;flex-wrap:wrap;padding:12px 26px;line-height:1.25}
+@media(min-width:900px){
+ .facts{max-width:1100px}.facts b,.facts.three b{font-size:clamp(34px,3.4vw,60px)}
+ .cols2 h2{font-size:clamp(30px,3.6vw,48px)}
+ .card h3{font-size:clamp(20px,2vw,26px)}
+}
+@media(min-width:900px) and (max-width:1199px){.card{flex-basis:calc((100% - 14px)/2.15)}}
+@media(max-width:360px){
+ h2{font-size:25px}p.big{font-size:24px}
+ .bar .brand img{height:64px}.bar .pill{padding:0 11px;font-size:14px}.lg>button{width:40px}
+ .txt a[href^="mailto:"]{font-size:19px!important}
+}
+@media(max-width:340px){
+ .team{grid-template-columns:minmax(0,1fr)}
+ .brief div{grid-template-columns:minmax(0,1fr)}
+ .next b{font-size:24px}
+}
+</style>
+<script>
+{const m=document.getElementById('lgm');
+const keep=()=>m.querySelectorAll('a').forEach(a=>{a.href=a.dataset.f+(location.hash||'')});
+keep();addEventListener('hashchange',keep);}
+</script>
+<script>
+{const q=s=>[...document.querySelectorAll(s)],bar=document.querySelector('.bar'),h=()=>document.documentElement.style.setProperty('--barh',bar.offsetHeight+'px');h();addEventListener('resize',h);
+const io=document.getElementById('inout'),bt=q('.flt button');
+bt.forEach(b=>b.onclick=()=>{const f=b.dataset.f;bt.forEach(x=>x.setAttribute('aria-pressed',x===b));
+ q('.sea').forEach(s=>s.hidden=!!f&&s.dataset.k!==f);io.hidden=!!f&&f!=='io';
+ q('.mem').forEach(m=>m.hidden=!m.querySelector('.sea:not([hidden])')&&!m.querySelector('.next'));
+ const y=document.querySelector('.flt').previousElementSibling.offsetHeight-bar.offsetHeight;if(scrollY>y)scrollTo({top:y,behavior:'instant'});b.scrollIntoView({block:'nearest',inline:'center'})});
+/* la vidéo se lit dans la page ; YouTube n'est appelé qu'au clic */
+const d=document.getElementById('ply'),px=d.querySelector('.px');d.querySelector('button').onclick=()=>d.close();d.addEventListener('close',()=>px.replaceChildren());
+document.addEventListener('click',e=>{const a=e.target.closest('.vid');if(!a||a.hidden||e.ctrlKey||e.metaKey)return;e.preventDefault();const f=document.createElement('iframe');d.querySelector('a').href=a.href;f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.id+'?autoplay=1&rel=0&hl='+document.documentElement.lang;f.allow='autoplay; fullscreen; encrypted-media';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title=a.querySelector('b')?.textContent||a.getAttribute('aria-label');px.replaceChildren(f);d.showModal()});
+q('.flt')[0].addEventListener('touchstart',e=>e.stopPropagation(),{passive:true});}
+{const V=[{"i":"EuZXRK55fC4","t":"IN/OUT 174","a":"Diane Magre","y":"2020","k":"io","c":"Confinement"},{"i":"u0n0UUi-Fak","t":"Clan (variations)","a":"Herman Diephuis","y":"2019","k":"r","c":"Artistes en résidence"},{"i":"6IPuYOfTl_c","t":"Alice de Faveri","a":"","y":"2025","k":"au","c":"Autoportraits"},{"i":"QUDaNuzOnz4","t":"IN/OUT 183","a":"Olga Deschamps","y":"2020","k":"io","c":"Confinement"},{"i":"vZS1nY-OGC4","t":"Rachele Pinzan","a":"","y":"2019","k":"au","c":"Autoportraits"},{"i":"_f2yCXqXK1Q","t":"Sara Sabatini","a":"","y":"2022","k":"vd","c":"Vidéo-danse"},{"i":"vAGeFmByGwI","t":"La manipulation","a":"Mathilde Borlée","y":"2020","k":"pap","c":"Projets artistiques personnels"},{"i":"oWutzHOxH8U","t":"Mey-Lynn Dichant","a":"","y":"2023","k":"vd","c":"Vidéo-danse"},{"i":"C-z0hUGf6GA","t":"Roberto Pozzuto","a":"","y":"2023","k":"vd","c":"Vidéo-danse"},{"i":"dgaXvVpWyKo","t":"Vitalba Zerilli","a":"","y":"2022","k":"vd","c":"Vidéo-danse"},{"i":"hZvlvKauJds","t":"IN/OUT 020","a":"Frédéric Audegond","y":"2020","k":"io","c":"Confinement"},{"i":"Byh9JNENWMw","t":"IN/OUT 123","a":"Fatemeh Ghorbani","y":"2020","k":"io","c":"Confinement"},{"i":"eFbGl-MHrbU","t":"IN/OUT 059","a":"Vanessa Piccioni","y":"2020","k":"io","c":"Confinement"},{"i":"jRXpRsVqp6Y","t":"Lorenzo Guerrini","a":"","y":"2019","k":"au","c":"Autoportraits"},{"i":"wOfYFAWqUeU","t":"Mariana Vaz Mora","a":"","y":"2025","k":"au","c":"Autoportraits"},{"i":"6eTNcO-Tlpg","t":"Premier Act(e)s","a":"Lou Remlinger","y":"2024","k":"vd","c":"Vidéo-danse"},{"i":"6y5jGz7QpUk","t":"Giovanna Ferrara","a":"","y":"2024","k":"vd","c":"Vidéo-danse"},{"i":"q1l5mOrWC_M","t":"IN/OUT 117","a":"Federica Manciagli","y":"2020","k":"io","c":"Confinement"},{"i":"2kd_WrRpYu0","t":"Lacs","a":"Yvann Alexandre","y":"2019","k":"r","c":"Artistes en résidence"},{"i":"zeDa2jWXDRM","t":"Khàos","a":"Giuditta Di Cataldi","y":"2020","k":"pap","c":"Projets artistiques personnels"},{"i":"oUohg95u8ro","t":"Réflexions","a":"Célia Jourdan","y":"2018","k":"vd","c":"Vidéo-danse"},{"i":"RpBhw8wE5bU","t":"Pasqualina Noël","a":"Danse contemporaine","y":"2018","k":"p","c":"Professeurs"},{"i":"6Ouaxt0v-lI","t":"Alessia Marino","a":"","y":"2023","k":"vd","c":"Vidéo-danse"},{"i":"WPkQpbZypgU","t":"Priscilla Kuang","a":"","y":"2023","k":"vd","c":"Vidéo-danse"},{"i":"DiZNvRzKFoY","t":"Vanessa Lumetta","a":"","y":"2025","k":"au","c":"Autoportraits"},{"i":"jVwyoPQabIs","t":"Annabella Aiello","a":"","y":"2025","k":"au","c":"Autoportraits"},{"i":"pFpZDskvXn4","t":"IN/OUT 196","a":"Rachele Pinzan","y":"2020","k":"io","c":"Confinement"},{"i":"X7wxkN2qguU","t":"Polina Yakovlieva","a":"","y":"2023","k":"vd","c":"Vidéo-danse"},{"i":"cvm3N_nzpuQ","t":"Instants","a":"Yeseul Ahn","y":"2018","k":"vd","c":"Vidéo-danse"},{"i":"0K_Lbnwsk7c","t":"How can I…","a":"Ivgi & Greben","y":"2019","k":"r","c":"Artistes en résidence"},{"i":"8zyG0-tnFGM","t":"Teaming","a":"Theo Clinkard","y":"2019","k":"r","c":"Artistes en résidence"},{"i":"e2TPsIhTfD4","t":"Gaston Rousset","a":"","y":"2024","k":"vd","c":"Vidéo-danse"},{"i":"3pZpAxDHu0o","t":"IN/OUT 126","a":"Simona Testa","y":"2020","k":"io","c":"Confinement"},{"i":"k6Be4SwMu_g","t":"ACTS au quotidien","a":"Eva Clamens","y":"2020","k":"v","c":"Vie de l'école"},{"i":"Pl5MUZG5API","t":"Anastasia Senikova","a":"","y":"2021","k":"au","c":"Autoportraits"},{"i":"7LXVnkgMFdY","t":"IN/OUT 007","a":"Pasqualina Noël","y":"2020","k":"io","c":"Confinement"},{"i":"5bGdm0RnRVQ","t":"IN/OUT 162","a":"Gaia Garatti","y":"2020","k":"io","c":"Confinement"},{"i":"S-mFyuIt6BQ","t":"Lou-Ann Mercure","a":"","y":"2023","k":"vd","c":"Vidéo-danse"},{"i":"FuRfg1yaWI8","t":"Le bateau","a":"Giuditta Di Cataldi","y":"2019","k":"sc","c":"Sur scène"},{"i":"wsBQca_hyNE","t":"IN/OUT 169","a":"Eva Clamens","y":"2020","k":"io","c":"Confinement"},{"i":"rzOYfE-XklQ","t":"La métamorphose","a":"Marie Pelisse","y":"2020","k":"pap","c":"Projets artistiques personnels"},{"i":"vpTkgS3MJOs","t":"IN/OUT 202","a":"Sanaz Ghorbani","y":"2020","k":"io","c":"Confinement"},{"i":"G4R30E7rPr8","t":"IN/OUT 119","a":"Marie Pelisse","y":"2020","k":"io","c":"Confinement"},{"i":"dSmLANJTYeE","t":"Marta Lo Nigro","a":"","y":"2022","k":"vd","c":"Vidéo-danse"},{"i":"mY0lVWOA-ko","t":"Emerentienne Dubourg","a":"Culture chorégraphique","y":"2018","k":"p","c":"Professeurs"},{"i":"6MpOiUrT0V8","t":"Cours de technique Graham, ESC1","a":"Vanessa Piccioni, réalisation","y":"2017","k":"v","c":"Vie de l'école"},{"i":"VALNLW67p-s","t":"IN/OUT 024","a":"Delphine Audoine","y":"2020","k":"io","c":"Confinement"},{"i":"w-cJWculNdk","t":"Olga Deschamps","a":"","y":"2020","k":"au","c":"Autoportraits"},{"i":"Ela7iThTr7I","t":"Film de saison","a":"","y":"2026-2027","k":"v","c":"Vie de l'école"},{"i":"Rtksz4iX6jg","t":"La Cène manquante","a":"Herman Diephuis","y":"2020","k":"r","c":"Artistes en résidence"},{"i":"cbsEzjAfaIM","t":"Marta Bedendi","a":"","y":"2024","k":"vd","c":"Vidéo-danse"},{"i":"BrUugn8JPN8","t":"IN/OUT 019","a":"Louise Breuil","y":"2020","k":"io","c":"Confinement"},{"i":"phQj91DCY4w","t":"Louise Breuil","a":"","y":"2020","k":"au","c":"Autoportraits"},{"i":"ET8-fdb7Vqk","t":"Film de saison","a":"","y":"2018-2019","k":"v","c":"Vie de l'école"},{"i":"O3fDZm3DYkc","t":"Macabre dance of the lunar arcane alive of night","a":"Inês De Vilhena","y":"2020","k":"pap","c":"Projets artistiques personnels"},{"i":"-dWUVPCAMjc","t":"IN/OUT 151","a":"Giorgia Anselmi","y":"2020","k":"io","c":"Confinement"},{"i":"BIyHCO5Hzms","t":"Joana Pimentel","a":"","y":"2021","k":"au","c":"Autoportraits"},{"i":"elmKBhr55gk","t":"IN/OUT 147","a":"Gustine Aléonard","y":"2020","k":"io","c":"Confinement"},{"i":"yT8jlyseMlQ","t":"Lucrezia Nocita","a":"","y":"2024","k":"vd","c":"Vidéo-danse"},{"i":"H7PO7tdywBQ","t":"IN/OUT 065","a":"Inês De Vilhena","y":"2020","k":"io","c":"Confinement"},{"i":"yMY4CUmIHws","t":"Les étudiants de 2e et 3e année","a":"","y":"2018","k":"vd","c":"Vidéo-danse"},{"i":"3iCBQunJ_04","t":"IN/OUT 179","a":"Louise Breuil","y":"2020","k":"io","c":"Confinement"},{"i":"mBPXASrwTEc","t":"Contamination","a":"Les danseurs d’ESC3","y":"2019","k":"sc","c":"Sur scène"},{"i":"TPUAU-TS9QE","t":"Le cerf (extrait)","a":"Ahreum Han","y":"2018","k":"pap","c":"Projets artistiques personnels"},{"i":"11exZjlmHX8","t":"Les rivières","a":"Axelle Henault","y":"2018","k":"vd","c":"Vidéo-danse"},{"i":"M78AtLVieg4","t":"IN/OUT 064","a":"Lorenzo Guerrini","y":"2020","k":"io","c":"Confinement"},{"i":"l-fgNm7Cwzc","t":"Tourmente","a":"Marie Pelisse","y":"2019","k":"sc","c":"Sur scène"},{"i":"AxzC4WZdtTA","t":"Lola Mino","a":"Danse contemporaine","y":"2018","k":"p","c":"Professeurs"},{"i":"9SRtg2i7U1E","t":"Clara-Luisa Koehler","a":"","y":"2024","k":"vd","c":"Vidéo-danse"},{"i":"n0Rq_0caa5g","t":"IN/OUT 054","a":"Mathilde Borlée","y":"2020","k":"io","c":"Confinement"},{"i":"CBoN5qsfdAw","t":"Clown","a":"Ahreum Han","y":"2019","k":"sc","c":"Sur scène"},{"i":"IO0tBNsImNM","t":"Il y eut un matin…","a":"Louise Breuil","y":"2019","k":"sc","c":"Sur scène"},{"i":"mjJWKDcGcKg","t":"Film de saison","a":"","y":"2022-2023","k":"v","c":"Vie de l'école"},{"i":"FJ5-kA-Fa38","t":"Francesca Cerqua","a":"","y":"2023","k":"vd","c":"Vidéo-danse"},{"i":"zD1aFQttjWs","t":"Wolves (extrait)","a":"Dana Raz","y":"2019","k":"r","c":"Artistes en résidence"}];const D=document,$1=s=>D.querySelector(s),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const stg=$1('.stg'),ball=$1('.ball'),zoom=$1('.zoom'),cap=$1('.cap'),go=$1('#go1'),rnd=$1('#rnd'),pau=$1('#pau'),sp=$1('.spk'),scn=$1('.disco');
+const IMG='img/traces/',spr=new Image();
+let R=200,spin=20,tilt=-10,vs=0,vt=0,run=!still,sel=null,anim=null,flt='',chosen=null,hv=null,dirty=true;
+/* boule : huit rangées de miroirs, une vidéo par miroir, chaque miroir taillé en petits carreaux */
+const rad=Math.PI/180,bc=$1('.ball canvas'),bx=bc.getContext('2d'),rings=[[70,5],[50,9],[30,11],[10,12],[-10,13],[-30,11],[-50,9],[-70,5]],F=[];let n=0;
+const P=(la,lo,r)=>[Math.sin(lo*rad)*Math.cos(la*rad)*r,-Math.sin(la*rad)*r,Math.cos(lo*rad)*Math.cos(la*rad)*r];
+const J=(a,b)=>{const x=Math.sin(a*127.1+b*311.7)*43758.5453;return x-Math.floor(x)};
+rings.forEach(([la,c],r)=>{for(let k=0;k<c;k++){const v=V[n],lo=(k+(r%2)*.5)*360/c,dl=180/c-1/Math.cos(la*rad),q=[P(la+9.3,lo-dl,1),P(la+9.3,lo+dl,1),P(la-9.3,lo+dl,1),P(la-9.3,lo-dl,1)],f={v,la,lo,q,nm:P(la,lo,1),t:[]};
+ const NX=la*la>2400?3:4,NY=3;for(let y=0;y<NY;y++)for(let x=0;x<NX;x++){const l=(u,w)=>[0,1,2].map(i=>(q[0][i]*(1-u)+q[1][i]*u)*(1-w)+(q[3][i]*(1-u)+q[2][i]*u)*w);const j1=J(n*17+x,y*7+1)-.5,j2=J(n*31+y,x*5+2)-.5;f.t.push({q:[l(x/NX,y/NY),l((x+1)/NX,y/NY),l((x+1)/NX,(y+1)/NY),l(x/NX,(y+1)/NY)],n:P(la+j1*26,lo+j2*30,1),red:J(n+x*3,y+9)>.86})}
+ F.push(f);n++}});
+/* toutes les vues sont dans une seule image, dix par ligne ; chacune est préparée en couleur et en gris */
+spr.onload=()=>{F.forEach((f,n)=>{const W=240,H=176,mk=()=>{const o=D.createElement('canvas');o.width=W;o.height=H;const g=o.getContext('2d');g.drawImage(spr,n%10*W,Math.floor(n/10)*H,W,H,0,0,W,H);return[o,g]};f.col=mk()[0];const[o,g]=mk();g.globalCompositeOperation='saturation';g.fillStyle='#808080';g.fillRect(0,0,W,H);g.globalCompositeOperation='soft-light';g.fillStyle='#fff6';g.fillRect(0,0,W,H);f.gry=o});dirty=true};spr.src=IMG+'boule.webp';
+const rot=p=>{const a=spin*rad,x=p[0]*Math.cos(a)+p[2]*Math.sin(a),z=-p[0]*Math.sin(a)+p[2]*Math.cos(a),c=Math.cos(tilt*rad),s=Math.sin(tilt*rad);return[x,p[1]*c-z*s,p[1]*s+z*c]};
+const prj=p=>{const r=rot(p),k=4.2/(4.2-r[2]);return[r[0]*k*R,r[1]*k*R]};
+const pth=q=>{bx.beginPath();q.forEach((p,i)=>i?bx.lineTo(p[0],p[1]):bx.moveTo(p[0],p[1]));bx.closePath()};
+const L=[-.42,-.52,.744];let dpr=1;
+const bdraw=()=>{const w=bc.width;bx.setTransform(1,0,0,1,0,0);bx.clearRect(0,0,w,w);bx.setTransform(dpr,0,0,dpr,w/2,w/2);
+ const g=bx.createRadialGradient(-R*.35,-R*.45,0,0,0,R*1.03);g.addColorStop(0,'#4a4a50');g.addColorStop(.6,'#161618');g.addColorStop(1,'#000');bx.fillStyle=g;bx.beginPath();bx.arc(0,0,R*1.015,0,7);bx.fill();
+ F.forEach(f=>{const c=rot(f.nm);f.z=c[2];f.p=null;if(c[2]<.2)return;const q=f.p=f.q.map(prj),on=f.v===sel||f===hv,off=flt&&f.v.k!==flt,im=on?f.col:f.gry;
+  bx.save();pth(q);bx.clip();if(im){const mid=(a,b)=>[(a[0]+b[0])/2,(a[1]+b[1])/2],W=Math.max(1,0),l=mid(q[0],q[3]),r=mid(q[1],q[2]),t=mid(q[0],q[1]),b=mid(q[3],q[2]),C=[(l[0]+r[0])/2,(l[1]+r[1])/2],z=1/Math.min(1,Math.cos((Math.abs(f.la)-9)*rad)?Math.cos(f.la*rad)/Math.cos((Math.abs(f.la)-9.3)*rad):1)*1.03;bx.globalAlpha=off?.12:1;bx.transform((r[0]-l[0])*z/240,(r[1]-l[1])*z/240,(b[0]-t[0])*1.03/176,(b[1]-t[1])*1.03/176,C[0],C[1]);bx.drawImage(im,-120,-88)}bx.restore();
+  if(on)return;const eg=1-c[2];
+  f.t.forEach(t=>{const n=rot(t.n),d=n[0]*L[0]+n[1]*L[1]+n[2]*L[2],h=Math.max(0,2*d*n[2]-L[2]),s=Math.pow(h,22),k=Math.min(.6,.07+eg*.42+Math.max(0,.45-d)*.35);pth(t.q.map(prj));
+   if(s>.06&&!off){if(t.red){const q=Math.min(1,s*1.8);bx.fillStyle=`rgba(0,0,0,${q})`;bx.fill();bx.fillStyle=`rgba(150,32,21,${q})`;bx.fill()}else{bx.fillStyle=`rgba(255,255,255,${Math.min(.93,s)})`;bx.fill()}}else{bx.fillStyle=`rgba(0,0,0,${k})`;bx.fill()}
+   bx.strokeStyle='rgba(0,0,0,.5)';bx.lineWidth=R/330;bx.stroke()})});
+ /* étoiles de lumière sur les plus gros éclats */
+ bx.globalCompositeOperation='lighter';F.forEach(f=>{if(!f.p||f.v===sel)return;f.t.forEach(t=>{const n=rot(t.n),d=n[0]*L[0]+n[1]*L[1]+n[2]*L[2],h=2*d*n[2]-L[2];if(h<.988||t.red)return;const a=(h-.988)/.012,p=prj(t.q[0]),e=R*.2*a;bx.fillStyle=`rgba(255,255,255,${a*.85})`;[0,1].forEach(o=>{bx.beginPath();o?(bx.moveTo(p[0]-e,p[1]),bx.lineTo(p[0],p[1]-R*.008),bx.lineTo(p[0]+e,p[1]),bx.lineTo(p[0],p[1]+R*.008)):(bx.moveTo(p[0],p[1]-e),bx.lineTo(p[0]+R*.008,p[1]),bx.lineTo(p[0],p[1]+e),bx.lineTo(p[0]-R*.008,p[1]));bx.fill()})})});bx.globalCompositeOperation='source-over'};
+const hit=e=>{const b=stg.getBoundingClientRect(),x=e.clientX-b.left-b.width/2,y=e.clientY-b.top-b.height/2;return F.find(f=>{if(!f.p)return false;let s=0;for(let i=0;i<4;i++){const a=f.p[i],c=f.p[(i+1)%4],k=(c[0]-a[0])*(y-a[1])-(c[1]-a[1])*(x-a[0]);if(k<0)s++}return s===0||s===4})||(Math.hypot(x,y)>R?null:F.filter(f=>f.p).map(f=>{const c=prj(f.nm);return[Math.hypot(c[0]-x,c[1]-y),f]}).sort((a,b)=>a[0]-b[0])[0][1])};
+const size=()=>{const w=stg.clientWidth,h=2;R=w*.455;dpr=Math.min(devicePixelRatio||1,2);bc.width=bc.height=Math.round(w*dpr);sp.width=scn.clientWidth/h;sp.height=scn.clientHeight/h;dirty=true};
+const text=v=>{if(!v)return;chosen=v;cap.querySelector('b').textContent=v.t+' ('+v.y+')';cap.querySelector('span').textContent=[v.a,v.c].filter(Boolean).join(' · ');go.hidden=false};
+const pick=v=>{sel=v;hv=null;if(v)text(v);dirty=true};
+const pool=()=>{const p=V.filter(v=>!flt||v.k===flt);return p.length?p:V};
+/* amener une vidéo devant */
+const front=(v,turns)=>{const f=F.find(x=>x.v===v);zoom.classList.remove('on');const from=spin;let to=-f.lo;while(to<from+turns*360)to+=360;if(!turns&&to-from>180)to-=360;const t0=performance.now(),T=still?1:turns?2600:650,ti=tilt,tt=-f.la;vs=vt=0;anim=t=>{const x=Math.min(1,(t-t0)/T),e=1-Math.pow(1-x,turns?4:3);spin=from+(to-from)*e;tilt=ti+(tt-ti)*e;if(x===1){anim=null;pick(v);zoom.querySelector('img').src=IMG+v.i+'.webp';zoom.classList.add('on')}}};
+const open=v=>{const a=D.createElement('a');a.className='vid';a.href='https://www.youtube.com/watch?v='+v.i;a.dataset.id=v.i;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',v.t);D.body.append(a);a.click();a.remove()};
+/* éclats de lumière projetés autour de la boule */
+const cx=sp.getContext('2d');const beams=()=>{const w=sp.width,h=sp.height,b=stg.getBoundingClientRect(),o=scn.getBoundingClientRect(),X=(b.left-o.left+b.width/2)/2,Y=(b.top-o.top+b.height/2)/2,K=Math.max(w,h)*.95;cx.clearRect(0,0,w,h);F.forEach((f,i)=>{for(let u=0;u<2;u++){const n=f.t[u*5].n,r=rot(n);if(r[2]<-.35)continue;const px=X+r[0]*K*(1.2-r[2]*.35),py=Y+r[1]*K*.85,s=2.5+((i*7+u*3)%5),a=.1+.2*(r[2]+.35);cx.save();cx.translate(px,py);cx.rotate(r[0]*.9);cx.fillStyle=(i+u)%7===0?'rgba(150,32,21,.8)':`rgba(255,255,255,${a})`;cx.fillRect(-s*(1+Math.abs(r[0])),-s*.75,s*2*(1+Math.abs(r[0])),s*1.5);cx.restore()}})};
+const frame=t=>{if(anim){anim(t);dirty=true}else if(!drag){if(run&&!sel&&!hov)vs+=(.16-vs)*.03;else vs*=.94;vt*=.9;if(Math.abs(vs)>.002||Math.abs(vt)>.002){spin+=vs;tilt=Math.max(-60,Math.min(60,tilt+vt));dirty=true}}
+ if(dirty&&vis){dirty=false;bdraw();beams();if(ms&&Math.abs(vs)>.002)over()}requestAnimationFrame(frame)};
+/* gestes */
+let ms=null,drag=null,hov=false,moved=0,vis=true;
+stg.addEventListener('pointerdown',e=>{if(e.target.closest('.zoom'))return;drag={x:e.clientX,y:e.clientY,b:hit(e)};moved=0;vs=vt=0;if(anim)anim=null});
+addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.x=e.clientX;drag.y=e.clientY;moved+=Math.abs(dx)+Math.abs(dy);if(moved>6&&(sel||zoom.classList.contains('on'))){zoom.classList.remove('on');pick(null)}const r=R;vs=dx*57/r;spin+=vs;if(e.pointerType==='mouse'){vt=-dy*40/r;tilt=Math.max(-60,Math.min(60,tilt+vt))}dirty=true});
+const up=()=>{if(!drag)return;const b=drag.b;drag=null;if(moved<=6&&b)front(b.v,0)};
+addEventListener('pointerup',up);addEventListener('pointercancel',()=>{drag=null});
+const over=()=>{if(!ms||drag||anim||sel)return;const f=hit(ms);hov=!!f;stg.style.cursor=f?'pointer':'';if(f!==hv){hv=f;if(f)text(f.v);dirty=true}};
+stg.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){ms=e.target.closest('.zoom')?null:{clientX:e.clientX,clientY:e.clientY};over()}});stg.addEventListener('pointerleave',()=>{ms=null;hov=false;if(hv){hv=null;dirty=true}});
+/* le doigt qui tourne la boule ne change pas de rubrique */
+['touchstart','touchmove','touchend'].forEach(k=>stg.addEventListener(k,e=>e.stopPropagation(),{passive:true}));
+zoom.onclick=()=>sel&&open(sel);go.onclick=()=>chosen&&open(chosen);
+rnd.onclick=()=>{const p=pool().filter(v=>v!==sel),v=p[Math.floor(Math.random()*p.length)];pick(null);front(v,2)};
+pau.onclick=()=>{run=!run;pau.textContent=run?pau.dataset.p:pau.dataset.r;if(run){pick(null);zoom.classList.remove('on')}dirty=true};
+/* les boutons de chapitre éclairent aussi la boule */
+D.querySelectorAll('.flt button').forEach(b=>b.addEventListener('click',()=>{flt=b.dataset.f;dirty=true}));
+new IntersectionObserver(e=>{vis=e[0].isIntersecting;dirty=true}).observe(scn);new ResizeObserver(size).observe(stg);addEventListener('resize',size);if(still)pau.hidden=true;size();requestAnimationFrame(frame);}
+</script>
+</body>
+</html>

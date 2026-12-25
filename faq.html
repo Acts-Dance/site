@@ -102,12 +102,13 @@ body.menu #menu li{opacity:1;transform:none}
   <li style="--i:1"><a href="ecole.html" data-v="ecole"><b>L'école</b><span>le projet, la direction</span></a></li>
   <li style="--i:2"><a href="formation.html" data-v="formation"><b>Formation</b><span>le cursus en trois ans</span></a></li>
   <li style="--i:3"><a href="equipe.html" data-v="equipe"><b>Équipe</b><span>les professeurs</span></a></li>
-  <li style="--i:4"><a href="admission.html" data-v="admission"><b>Admission</b><span>le concours, les étapes</span></a></li>
-  <li style="--i:5"><a href="audition.html" data-v="audition"><b>Audition 2027</b><span>Paris et Milan</span></a></li>
-  <li style="--i:6"><a href="scolarite.html" data-v="scolarite"><b>Scolarité et frais</b><span>calendrier, frais, bourses</span></a></li>
-  <li style="--i:7"><a href="candidater.html" data-v="candidater"><b>Candidater</b><span>le formulaire</span></a></li>
-  <li style="--i:8"><a href="faq.html" data-v="faq"><b>FAQ</b><span>vos questions</span></a></li>
-  <li style="--i:9"><a href="contact.html" data-v="contact"><b>Contact</b><span>nous trouver</span></a></li>
+  <li style="--i:4"><a href="traces.html" data-v="traces"><b>Traces</b><span>les vidéos de ACTS</span></a></li>
+  <li style="--i:5"><a href="admission.html" data-v="admission"><b>Admission</b><span>le concours, les étapes</span></a></li>
+  <li style="--i:6"><a href="audition.html" data-v="audition"><b>Audition 2027</b><span>Paris et Milan</span></a></li>
+  <li style="--i:7"><a href="scolarite.html" data-v="scolarite"><b>Scolarité et frais</b><span>calendrier, frais, bourses</span></a></li>
+  <li style="--i:8"><a href="candidater.html" data-v="candidater"><b>Candidater</b><span>le formulaire</span></a></li>
+  <li style="--i:9"><a href="faq.html" data-v="faq"><b>FAQ</b><span>vos questions</span></a></li>
+  <li style="--i:10"><a href="contact.html" data-v="contact"><b>Contact</b><span>nous trouver</span></a></li>
  </ol>
 </nav>
 
@@ -348,7 +349,7 @@ $('#menu').addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)}
 
 /* rideau entre deux pages : chaque rubrique est une page à part */
 const cur=$('#curtain'),ct=$('#ctitle');
-const PAGES={"accueil": "./", "ecole": "ecole.html", "formation": "formation.html", "equipe": "equipe.html", "admission": "admission.html", "audition": "audition.html", "scolarite": "scolarite.html", "candidater": "candidater.html", "faq": "faq.html", "contact": "contact.html", "mentions": "mentions-legales.html"},TITLES={"accueil": "ACTS", "ecole": "L'école", "formation": "Formation", "equipe": "Équipe", "admission": "Admission", "audition": "Audition 2027", "scolarite": "Scolarité et frais", "candidater": "Candidater", "faq": "FAQ", "contact": "Contact", "mentions": "Mentions légales"},HERE='faq';
+const PAGES={"accueil": "./", "ecole": "ecole.html", "formation": "formation.html", "equipe": "equipe.html", "traces": "traces.html", "admission": "admission.html", "audition": "audition.html", "scolarite": "scolarite.html", "candidater": "candidater.html", "faq": "faq.html", "contact": "contact.html", "mentions": "mentions-legales.html"},TITLES={"accueil": "ACTS", "ecole": "L'école", "formation": "Formation", "equipe": "Équipe", "traces": "Traces", "admission": "Admission", "audition": "Audition 2027", "scolarite": "Scolarité et frais", "candidater": "Candidater", "faq": "FAQ", "contact": "Contact", "mentions": "Mentions légales"},HERE='faq';
 $$('#prog a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===HERE));
 {const f=document.querySelector('.view .tab');f&&f.classList.add('on');}
 const goTo=(url,t)=>{if(reduce){location.href=url;return}try{sessionStorage.setItem('acts-curtain',t||'')}catch(e){}ct.textContent=t||'';cur.className='in';setTimeout(()=>{location.href=url},430)};
