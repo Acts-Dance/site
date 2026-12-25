@@ -8,12 +8,11 @@
 <script>
 /* anciennes adresses de l'ancien site : renvoi vers la rubrique correspondante du nouveau site */
 (function(){
- var R={"concours": "#admission", "admissiontoacts": "en.html#admission", "artistechoregraphique": "#formation", "enseignements": "#formation", "esc3": "#formation", "mobilite-internationale": "#formation", "infos": "#contact", "acces": "#contact", "faq": "#faq", "copie-de-faq": "#faq", "scolarite": "#scolarite", "services-aux-etudiants": "#scolarite", "administratif1ercycle": "#scolarite", "copie-de-l-equipe-1er-cycle": "#equipe", "copie-de-professionnels": "#equipe", "copie-de-professionnels-1": "#equipe", "acts-insegnanti-2024": "it.html#equipe", "partenaires": "#ecole", "corporeitesetpraxis": "#ecole", "corporeitesetpraxiscursus": "#ecole", "corporeitesetpraxisequipe": "#ecole", "corporeitesetpraxiscompetences": "#ecole", "corporeitesetpraxisadministratif": "#ecole", "italia": "it.html", "italia2": "it.html", "italia3": "it.html", "italia4": "it.html"};
- var p=location.pathname.replace(/^\/+|\/+$/g,'').toLowerCase().split('/').pop().replace(/\.html?$/,'');
- var h=location.hostname, base=(h==='www.acts-dance.com'||h==='acts-dance.com')?'/':'https://www.acts-dance.com/';
- var lang='';
- var t=R.hasOwnProperty(p)?R[p]:lang;
- if(lang&&t.indexOf('.html')<0)t=lang+(t.charAt(0)==='#'?t:'');
+ var P={"fr": {"accueil": "", "ecole": "ecole.html", "formation": "formation.html", "equipe": "equipe.html", "admission": "admission.html", "scolarite": "scolarite.html", "candidater": "candidater.html", "faq": "faq.html", "contact": "contact.html", "mentions": "mentions-legales.html"}, "en": {"accueil": "en/", "ecole": "en/school.html", "formation": "en/programme.html", "equipe": "en/faculty.html", "admission": "en/admissions.html", "scolarite": "en/fees.html", "candidater": "en/apply.html", "faq": "en/faq.html", "contact": "en/contact.html", "mentions": "en/legal-notice.html"}, "it": {"accueil": "it/", "ecole": "it/scuola.html", "formation": "it/formazione.html", "equipe": "it/docenti.html", "admission": "it/ammissione.html", "scolarite": "it/costi.html", "candidater": "it/candidatura.html", "faq": "it/faq.html", "contact": "it/contatti.html", "mentions": "it/note-legali.html"}},R={"concours": [null, "admission"], "admissiontoacts": ["en", "admission"], "artistechoregraphique": [null, "formation"], "enseignements": [null, "formation"], "esc3": [null, "formation"], "mobilite-internationale": [null, "formation"], "infos": [null, "contact"], "acces": [null, "contact"], "faq": [null, "faq"], "copie-de-faq": [null, "faq"], "scolarite": [null, "scolarite"], "services-aux-etudiants": [null, "scolarite"], "administratif1ercycle": [null, "scolarite"], "copie-de-l-equipe-1er-cycle": [null, "equipe"], "copie-de-professionnels": [null, "equipe"], "copie-de-professionnels-1": [null, "equipe"], "acts-insegnanti-2024": ["it", "equipe"], "partenaires": [null, "ecole"], "corporeitesetpraxis": [null, "ecole"], "corporeitesetpraxiscursus": [null, "ecole"], "corporeitesetpraxisequipe": [null, "ecole"], "corporeitesetpraxiscompetences": [null, "ecole"], "corporeitesetpraxisadministratif": [null, "ecole"], "italia": ["it", "accueil"], "italia2": ["it", "accueil"], "italia3": ["it", "accueil"], "italia4": ["it", "accueil"]};
+ var seg=location.pathname.replace(/^\/+|\/+$/g,'').toLowerCase().split('/'),p=seg[seg.length-1].replace(/\.html?$/,'');
+ var lg="auto"; if(lg==='auto')lg=(seg[0]==='en'||seg[0]==='it')?seg[0]:'fr';
+ var h=location.hostname,base=(h==='www.acts-dance.com'||h==='acts-dance.com')?'/':'https://www.acts-dance.com/';
+ var r=R.hasOwnProperty(p)?R[p]:[null,'accueil'],t=P[r[0]||lg][r[1]];
  location.replace(base+t);
 })();
 </script>
@@ -24,8 +23,8 @@
 <h1>ACTS</h1>
 <span></span>
 <p>Cette page a changé d'adresse. <a href="https://www.acts-dance.com/">Aller sur le site</a></p>
-<p>This page has moved. <a href="https://www.acts-dance.com/en.html">Go to the website</a></p>
-<p>Questa pagina è stata spostata. <a href="https://www.acts-dance.com/it.html">Vai al sito</a></p>
+<p>This page has moved. <a href="https://www.acts-dance.com/en/">Go to the website</a></p>
+<p>Questa pagina è stata spostata. <a href="https://www.acts-dance.com/it/">Vai al sito</a></p>
 </main>
 </body>
 </html>

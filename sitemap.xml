@@ -4,24 +4,240 @@
     <loc>https://www.acts-dance.com/</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en.html"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/"/>
   </url>
   <url>
-    <loc>https://www.acts-dance.com/en.html</loc>
+    <loc>https://www.acts-dance.com/en/</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en.html"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/"/>
   </url>
   <url>
-    <loc>https://www.acts-dance.com/it.html</loc>
+    <loc>https://www.acts-dance.com/it/</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en.html"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/ecole.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/ecole.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/school.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/scuola.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/ecole.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/en/school.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/ecole.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/school.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/scuola.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/ecole.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/it/scuola.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/ecole.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/school.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/scuola.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/ecole.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/formation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/formation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/programme.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/formazione.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/formation.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/en/programme.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/formation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/programme.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/formazione.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/formation.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/it/formazione.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/formation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/programme.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/formazione.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/formation.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/equipe.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/equipe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/faculty.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/docenti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/equipe.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/en/faculty.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/equipe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/faculty.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/docenti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/equipe.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/it/docenti.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/equipe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/faculty.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/docenti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/equipe.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/admission.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/admission.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/admissions.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/ammissione.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/admission.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/en/admissions.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/admission.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/admissions.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/ammissione.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/admission.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/it/ammissione.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/admission.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/admissions.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/ammissione.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/admission.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/scolarite.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/scolarite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/fees.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/costi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/scolarite.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/en/fees.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/scolarite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/fees.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/costi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/scolarite.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/it/costi.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/scolarite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/fees.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/costi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/scolarite.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/candidater.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/candidater.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/apply.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/candidatura.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/candidater.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/en/apply.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/candidater.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/apply.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/candidatura.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/candidater.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/it/candidatura.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/candidater.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/apply.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/candidatura.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/candidater.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/faq.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/faq.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/en/faq.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/faq.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/it/faq.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/faq.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/contact.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/contact.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/en/contact.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/contact.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/it/contatti.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/contatti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/contact.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/mentions-legales.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/note-legali.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/mentions-legales.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/en/legal-notice.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/note-legali.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/mentions-legales.html"/>
+  </url>
+  <url>
+    <loc>https://www.acts-dance.com/it/note-legali.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.acts-dance.com/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.acts-dance.com/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.acts-dance.com/it/note-legali.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.acts-dance.com/mentions-legales.html"/>
   </url>
 </urlset>
