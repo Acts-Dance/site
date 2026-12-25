@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ACTS — École de danse contemporaine de Paris</title>
+<script>
+/* anciennes adresses de l'ancien site : renvoi vers la rubrique correspondante du nouveau site */
+(function(){
+ var R={"concours": "#admission", "admissiontoacts": "en.html#admission", "artistechoregraphique": "#formation", "enseignements": "#formation", "esc3": "#formation", "mobilite-internationale": "#formation", "infos": "#contact", "acces": "#contact", "faq": "#faq", "copie-de-faq": "#faq", "scolarite": "#scolarite", "services-aux-etudiants": "#scolarite", "administratif1ercycle": "#scolarite", "copie-de-l-equipe-1er-cycle": "#equipe", "copie-de-professionnels": "#equipe", "copie-de-professionnels-1": "#equipe", "acts-insegnanti-2024": "it.html#equipe", "partenaires": "#ecole", "corporeitesetpraxis": "#ecole", "corporeitesetpraxiscursus": "#ecole", "corporeitesetpraxisequipe": "#ecole", "corporeitesetpraxiscompetences": "#ecole", "corporeitesetpraxisadministratif": "#ecole", "italia": "it.html", "italia2": "it.html", "italia3": "it.html", "italia4": "it.html"};
+ var p=location.pathname.replace(/^\/+|\/+$/g,'').toLowerCase().split('/').pop().replace(/\.html?$/,'');
+ var h=location.hostname, base=(h==='www.acts-dance.com'||h==='acts-dance.com')?'/':'https://www.acts-dance.com/';
+ var lang='';
+ var t=R.hasOwnProperty(p)?R[p]:lang;
+ if(lang&&t.indexOf('.html')<0)t=lang+(t.charAt(0)==='#'?t:'');
+ location.replace(base+t);
+})();
+</script>
+<style>body{margin:0;background:#000;color:#fff;font:16px/1.5 Arial,Helvetica,sans-serif;display:grid;place-items:center;min-height:100vh;text-align:center;padding:24px;box-sizing:border-box}a{color:#fff}h1{font:500 32px/1.1 Arial,sans-serif;margin:0 0 12px}span{display:block;width:60px;height:3px;background:#962015;margin:18px auto}</style>
+</head>
+<body>
+<main>
+<h1>ACTS</h1>
+<span></span>
+<p>Cette page a changé d'adresse. <a href="https://www.acts-dance.com/">Aller sur le site</a></p>
+<p>This page has moved. <a href="https://www.acts-dance.com/en.html">Go to the website</a></p>
+<p>Questa pagina è stata spostata. <a href="https://www.acts-dance.com/it.html">Vai al sito</a></p>
+</main>
+</body>
+</html>
