@@ -103,10 +103,11 @@ body.menu #menu li{opacity:1;transform:none}
   <li style="--i:2"><a href="formazione.html" data-v="formation"><b>Formazione</b><span>il percorso in tre anni</span></a></li>
   <li style="--i:3"><a href="docenti.html" data-v="equipe"><b>Docenti</b><span>gli insegnanti</span></a></li>
   <li style="--i:4"><a href="ammissione.html" data-v="admission"><b>Ammissione</b><span>il concorso, le fasi</span></a></li>
-  <li style="--i:5"><a href="costi.html" data-v="scolarite"><b>Frequenza e costi</b><span>calendario, costi, borse</span></a></li>
-  <li style="--i:6"><a href="candidatura.html" data-v="candidater"><b>Candidati</b><span>il modulo</span></a></li>
-  <li style="--i:7"><a href="faq.html" data-v="faq"><b>FAQ</b><span>le tue domande</span></a></li>
-  <li style="--i:8"><a href="contatti.html" data-v="contact"><b>Contatti</b><span>dove siamo</span></a></li>
+  <li style="--i:5"><a href="audizioni.html" data-v="audition"><b>Audizioni 2027</b><span>Parigi e Milano</span></a></li>
+  <li style="--i:6"><a href="costi.html" data-v="scolarite"><b>Frequenza e costi</b><span>calendario, costi, borse</span></a></li>
+  <li style="--i:7"><a href="candidatura.html" data-v="candidater"><b>Candidati</b><span>il modulo</span></a></li>
+  <li style="--i:8"><a href="faq.html" data-v="faq"><b>FAQ</b><span>le tue domande</span></a></li>
+  <li style="--i:9"><a href="contatti.html" data-v="contact"><b>Contatti</b><span>dove siamo</span></a></li>
  </ol>
 </nav>
 
@@ -296,6 +297,7 @@ body.menu #menu li{opacity:1;transform:none}
    <h2 class="ph">Lo svolgimento dell'audizione</h2>
    <p class="ph">L'audizione si svolge a scuola, a Parigi, durante le attività degli studenti, in una data fissata di comune accordo. Partecipi a una lezione di danza classica, presenti una breve variazione contemporanea a tua scelta, poi hai uno scambio con un membro del corpo docente.</p>
    <p class="ph soft">Vieni con il tuo abituale abbigliamento da lavoro. Per i candidati che vivono lontano da Parigi, l'audizione può, a seconda dei casi, svolgersi online.</p>
+   <div class="row ph"><a class="pill red" href="audizioni.html">Audizioni 2027: Parigi e Milano</a></div>
   </div>
  </div>
 
@@ -334,9 +336,10 @@ body.menu #menu li{opacity:1;transform:none}
    </div>
   </div>
   <div class="row"><a class="pill red" href="candidatura.html">Invia la mia candidatura</a><a class="pill" href="costi.html">Frequenza e costi</a><a class="pill" href="../brochures/brochure-acts-it.pdf" target="_blank" rel="noopener">Scarica la brochure (PDF)</a></div>
-  <a class="next dark" href="costi.html"><span>Sezione successiva</span><b>Frequenza e costi →</b></a>
+  <a class="next dark" href="audizioni.html"><span>Sezione successiva</span><b>Audizioni 2027 →</b></a>
  </div>
 </section>
+
 
 
 
@@ -399,7 +402,7 @@ $('#menu').addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)}
 
 /* rideau entre deux pages : chaque rubrique est une page à part */
 const cur=$('#curtain'),ct=$('#ctitle');
-const PAGES={"accueil": "./", "ecole": "scuola.html", "formation": "formazione.html", "equipe": "docenti.html", "admission": "ammissione.html", "scolarite": "costi.html", "candidater": "candidatura.html", "faq": "faq.html", "contact": "contatti.html", "mentions": "note-legali.html"},TITLES={"accueil": "ACTS", "ecole": "La scuola", "formation": "Formazione", "equipe": "Docenti", "admission": "Ammissione", "scolarite": "Frequenza e costi", "candidater": "Candidati", "faq": "FAQ", "contact": "Contatti", "mentions": "Note legali"},HERE='admission';
+const PAGES={"accueil": "./", "ecole": "scuola.html", "formation": "formazione.html", "equipe": "docenti.html", "admission": "ammissione.html", "audition": "audizioni.html", "scolarite": "costi.html", "candidater": "candidatura.html", "faq": "faq.html", "contact": "contatti.html", "mentions": "note-legali.html"},TITLES={"accueil": "ACTS", "ecole": "La scuola", "formation": "Formazione", "equipe": "Docenti", "admission": "Ammissione", "audition": "Audizioni 2027", "scolarite": "Frequenza e costi", "candidater": "Candidati", "faq": "FAQ", "contact": "Contatti", "mentions": "Note legali"},HERE='admission';
 $$('#prog a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===HERE));
 {const f=document.querySelector('.view .tab');f&&f.classList.add('on');}
 const goTo=(url,t)=>{if(reduce){location.href=url;return}try{sessionStorage.setItem('acts-curtain',t||'')}catch(e){}ct.textContent=t||'';cur.className='in';setTimeout(()=>{location.href=url},430)};
