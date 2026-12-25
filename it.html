@@ -8,6 +8,12 @@
 
 
 
+
+
+
+
+
+
 <meta name="description" content="ACTS, istituto privato di istruzione superiore a Parigi: un percorso di tre anni per diventare artista coreografico. Danza classica, tecnica Graham, danza contemporanea, ricerca e creazione. Ammissione, costi, candidatura online.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500&display=swap" rel="stylesheet">
@@ -16,8 +22,9 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-snap-type:y proximity;scroll-padding-top:0;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Arial,Helvetica,sans-serif;overflow-x:clip}
+body{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:normal;word-break:normal}.nw{white-space:nowrap}
 h1,h2,h3{font-family:"Syne",Arial,Helvetica,sans-serif;font-weight:500;line-height:1.05;margin:0 0 .5em;letter-spacing:-.01em}
-h1{font-size:clamp(40px,10vw,84px)}h2{font-size:clamp(32px,7.4vw,58px)}h3{font-size:clamp(22px,4.6vw,30px)}
+h1{font-size:clamp(40px,10vw,84px)}@media(max-width:340px){h1{font-size:30px}}h2{font-size:clamp(32px,7.4vw,58px)}h3{font-size:clamp(22px,4.6vw,30px)}
 p{margin:0 0 .9em;max-width:62ch}a{color:inherit}
 :focus-visible{outline:3px solid var(--red2);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -131,7 +138,7 @@ body.menu #menu li{opacity:1;transform:none}
 
 <style>
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px;margin-top:8px;max-width:900px}
-.facts b{display:block;font:500 clamp(30px,8vw,88px)/1 "Syne",Arial,sans-serif;overflow-wrap:break-word;hyphens:auto}
+.facts b{display:block;font:500 clamp(30px,8vw,88px)/1 "Syne",Arial,sans-serif}
 .facts span{display:block;font-size:15px;margin-top:6px;color:#ffffffd6;max-width:24ch}
 @media(min-width:900px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style>
@@ -143,11 +150,12 @@ body.menu #menu li{opacity:1;transform:none}
 .card{flex:0 0 84%;scroll-snap-align:center;min-width:0;background:#1a1a1a;color:#fff;display:grid;grid-template-rows:auto 1fr;border:1px solid #ffffff38;border-radius:2px;overflow:hidden}
 .card img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:var(--fx,50%) var(--fy,50%);display:block}
 .card .in{padding:18px 18px 8px}
-.card h3{margin-bottom:.35em}.card p{font-size:16px}
+.card h3{margin-bottom:.35em;font-size:clamp(20px,4.6vw,30px)}@media(max-width:340px){.card h3{font-size:18px}}.card p{font-size:16px}
 .card.solid{background:var(--red)}
 .tab.paper .card{background:#f2f0ee;color:#000;border-color:#0000001f}.tab.paper .card.solid{background:var(--red);color:#fff}
 .hctl{display:flex;align-items:center;gap:10px;padding:12px max(6vw,20px) 0}
 .hctl button{width:44px;height:44px;border-radius:50%;border:1.5px solid currentColor;background:none;color:inherit;font-size:18px;cursor:pointer}
+[data-g].fits .hctl{display:none}
 .dots{display:flex;gap:6px;flex:1}.dots i{height:3px;flex:1;max-width:40px;background:currentColor;opacity:.28;transition:opacity .3s}.dots i.on{opacity:1}
 @media(min-width:900px){.card{flex-basis:calc((100% - 28px)/3.15)}}
 </style>
@@ -194,8 +202,8 @@ body.menu #menu li{opacity:1;transform:none}
 .cols2{display:grid;gap:28px 6vw;max-width:1100px}.cols3{display:grid;gap:20px 4vw;margin-top:18px}
 @media(min-width:900px){.cols2{grid-template-columns:repeat(2,minmax(0,1fr))}.cols3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .check{list-style:none;margin:0 0 1.2em;padding:0}.check li{position:relative;padding:0 0 10px 22px}.check li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:2px;background:var(--red)}
-.fees{display:grid;gap:30px;max-width:1000px}.fees b{display:block;white-space:nowrap;font:500 clamp(44px,11vw,84px)/.95 "Syne",Arial,sans-serif;margin-bottom:10px}.fees p{color:#ffffffd6}
-@media(min-width:900px){.fees{grid-template-columns:repeat(2,minmax(0,1fr));gap:6vw}}
+.fees{display:grid;gap:30px;max-width:1000px}.fees b{display:block;white-space:nowrap;font:500 clamp(30px,9vw,84px)/.95 "Syne",Arial,sans-serif;margin-bottom:10px}.fees p{color:#ffffffd6}
+@media(min-width:900px){.fees{grid-template-columns:repeat(2,minmax(0,1fr));gap:6vw}.fees b{font-size:clamp(36px,3.4vw,60px)}}
 .cal{list-style:none;margin:0;padding:0;border-left:2px solid var(--red);max-width:560px}
 .cal li{position:relative;padding:0 0 18px 22px;color:var(--soft);font-size:15px}.cal li::before{content:"";position:absolute;left:-7px;top:.35em;width:12px;height:12px;border-radius:50%;background:var(--red)}
 .cal b{display:block;font:500 22px/1.2 "Syne",Arial,sans-serif;color:#fff;margin-bottom:2px}
@@ -791,36 +799,23 @@ body.menu #menu li{opacity:1;transform:none}
  </div>
 </section>
 
-<!-- ================= ARCHIVES ================= -->
-<section class="view" data-view="archives" data-title="Archivio" hidden>
- <div class="tab mid">
-  <div class="txt" style="max-width:none">
-   <p class="kick ph">Archivio</p>
-   <h1 class="ph">Archivio</h1>
-   <p class="ph">Dalla sua fondazione, ACTS ha accolto numerosi artisti in residenza e presentato al pubblico il lavoro dei suoi studenti.</p>
-   <div class="cols3">
-    <div class="ph"><h3>Residenze 2013-2021</h3><p class="soft">Le residenze coreografiche e gli artisti ospiti delle stagioni passate.</p></div>
-    <div class="ph"><h3>IN/OUT 2020</h3><p class="soft">I film realizzati dagli studenti durante il lockdown.</p></div>
-    <div class="ph"><h3>Corporéités &amp; Praxis</h3><p class="soft">Il programma di secondo ciclo « Corporéités &amp; Praxis » è sospeso.</p></div>
-   </div>
-  </div>
- </div>
-</section>
 
 </main>
 
 <footer class="foot">
  <p><b>ACTS — École de danse contemporaine de Paris</b> · contact@acts-dance.com</p>
  <p>Istituto privato di istruzione superiore - <b>UAI 0755735B</b> - Dichiarazione al Rectorat de Paris n. E13-10<br>Diploma d'istituto, primo ciclo di istruzione superiore (bac+3)<br>180 ECTS, non è un diploma nazionale né un titolo RNCP · Mediatore dei consumatori: CM2C, www.cm2c.net</p>
- <p>Foto © Pasqualina Noël / ACTS · <a href="#mentions">Note legali</a> · <a href="#archives">Archivio</a> · <a href="https://www.instagram.com/acts_paris/">Instagram @acts_paris</a></p>
+ <p>Foto © Pasqualina Noël / ACTS · <a href="#mentions">Note legali</a> · <a href="https://www.instagram.com/acts_paris/">Instagram @acts_paris</a></p>
 </footer>
 
 <div class="swipehint" id="hint">← scorri di lato: sezione successiva →</div>
 
 <script>
 {
-const BUILT=[...document.querySelectorAll('#prog a')].map(a=>a.dataset.v),ROUTES=[...BUILT,'mentions','archives'];
+const BUILT=[...document.querySelectorAll('#prog a')].map(a=>a.dataset.v),ROUTES=[...BUILT,'mentions'];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* aucun mot coupé en fin de ligne : les mots composés et les adresses restent d'un seul tenant */
+(()=>{const re=/\S*[\p{L}\p{N}][-\u2010][\p{L}\p{N}]\S*/u,todo=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode())){if(!n.parentElement.closest('script,style,textarea,.nw')&&re.test(n.data))todo.push(n)}todo.forEach(n=>{const f=document.createDocumentFragment();n.data.split(/(\s+)/).forEach(t=>{if(!t)return;if(re.test(t)){const e=document.createElement('span');e.className='nw';e.textContent=t;f.appendChild(e)}else f.appendChild(document.createTextNode(t))});if(/flex|grid/.test(getComputedStyle(n.parentElement).display)){const b=document.createElement('span');b.appendChild(f);n.replaceWith(b)}else n.replaceWith(f)})})();
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 
@@ -838,10 +833,11 @@ $$('[data-g]').forEach(g=>{
  const ds=[...dots.children];
  const cur=()=>{if(hs.scrollLeft<8)return 0;if(hs.scrollLeft+hs.clientWidth>=hs.scrollWidth-8)return cards.length-1;let b=0,bd=1e9;const c=hs.scrollLeft+hs.clientWidth/2;cards.forEach((k,i)=>{const d=Math.abs(k.offsetLeft+k.offsetWidth/2-c);if(d<bd){bd=d;b=i}});return b};
  const paint=()=>{const c=cur();ds.forEach((d,i)=>d.classList.toggle('on',i===c))};
- const goTo=i=>{i=Math.max(0,Math.min(cards.length-1,i));cards[i].scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest',inline:'center'})};
- g.querySelector('[data-p]').onclick=()=>goTo(cur()-1);
- g.querySelector('[data-n]').onclick=()=>goTo(cur()+1);
- hs.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();goTo(cur()+1)}if(e.key==='ArrowLeft'){e.preventDefault();goTo(cur()-1)}});
+ const step=d=>{const k=cards[1]||cards[0];const st=k.offsetWidth+(parseFloat(getComputedStyle(hs).columnGap)||0);hs.scrollBy({left:d*st,behavior:reduce?'auto':'smooth'})};
+ g.querySelector('[data-p]').onclick=()=>step(-1);
+ g.querySelector('[data-n]').onclick=()=>step(1);
+ hs.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+ const fit=()=>g.classList.toggle('fits',hs.scrollWidth<=hs.clientWidth+2);new ResizeObserver(fit).observe(hs);
  hs.addEventListener('scroll',()=>requestAnimationFrame(paint),{passive:true});paint();
 });
 
@@ -887,6 +883,28 @@ const hint=$('#hint');
 if(matchMedia('(pointer:coarse)').matches){setTimeout(()=>hint.classList.add('on'),2200);setTimeout(()=>hint.classList.remove('on'),6200)}
 }
 </script>
+<style id="nocut-css">
+/* aucun mot coupé : tailles ajustées pour que chaque mot tienne dans sa case */
+.bar .pill{flex-shrink:0}
+#menu a{flex-wrap:wrap}#menu a b{flex-shrink:0}#menu a span{flex:1 1 9em}
+.pill.big{max-width:100%;flex-wrap:wrap;padding:12px 26px;line-height:1.25}
+@media(min-width:900px){
+ .facts{max-width:1100px}.facts b,.facts.three b{font-size:clamp(34px,3.4vw,60px)}
+ .cols2 h2{font-size:clamp(30px,3.6vw,48px)}
+ .card h3{font-size:clamp(20px,2vw,26px)}
+}
+@media(min-width:900px) and (max-width:1199px){.card{flex-basis:calc((100% - 14px)/2.15)}}
+@media(max-width:360px){
+ h2{font-size:25px}p.big{font-size:24px}
+ .bar .brand img{height:56px}.bar .pill{padding:0 11px;font-size:14px}.lg>button{width:40px}
+ .txt a[href^="mailto:"]{font-size:19px!important}
+}
+@media(max-width:340px){
+ .team{grid-template-columns:minmax(0,1fr)}
+ .brief div{grid-template-columns:minmax(0,1fr)}
+ .next b{font-size:24px}
+}
+</style>
 <script>
 {const b=document.getElementById('lgbtn'),m=document.getElementById('lgm');
 const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o)};
