@@ -301,6 +301,32 @@ body.menu #menu li{opacity:1;transform:none}
   </div>
  </div>
 
+ <!-- premier pas : debut -->
+ <style>
+ #premier-pas{align-content:center;gap:34px}
+ #premier-pas .bande{margin:0 calc(-1*max(6vw,20px));height:clamp(230px,40svh,420px);overflow:hidden}
+ #premier-pas .bande img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+ #premier-pas .txt{max-width:none}
+ @media(min-width:900px){#premier-pas .txt{display:grid;grid-template-columns:1.15fr 1fr;column-gap:6vw}#premier-pas .txt h2,#premier-pas .txt .acc{grid-column:1}#premier-pas .txt .d{grid-column:2;grid-row:1/span 2}}
+ @media(max-width:899px){#premier-pas .bande{height:clamp(220px,32svh,300px)}#premier-pas .bande img{height:175%;transform:translateY(-24%);object-position:86% 50%}}
+ </style>
+ <div class="tab" id="premier-pas">
+  <figure class="bande"><img src="../img/trois.jpg" srcset="../img/w/trois-640.webp 640w, ../img/w/trois-1024.webp 1024w, ../img/w/trois-1440.webp 1440w" sizes="(orientation: portrait) 100vh, 100vw" alt="ACTS students on stage, in colourful clothes, leaning against a stone wall" loading="lazy"></figure>
+  <div class="txt">
+   <h2 class="ph">Want to know more before you apply?</h2>
+   <p class="ph acc" style="font-size:clamp(18px,2vw,22px)">Write to us, ask your questions or come and see us dance.</p>
+   <div class="d">
+    <p class="ph" id="prochaine">Next public performance:<br><b>Friday 22 January 2027, 7.30 pm</b><br>Le Regard du Cygne, 210 rue de Belleville, Paris</p>
+    <div class="row ph"><a class="pill red" href="mailto:contact@acts-dance.com?subject=Audition%202027%3A%20my%20question">Write to ACTS</a></div>
+    <p class="ph soft" style="font-size:14px;margin-top:14px">If the button doesn't open: contact@acts-dance.com</p>
+   </div>
+  </div>
+ </div>
+ <script>
+ {const P=[["2027-01-22", "Friday 22 January 2027, 7.30 pm"], ["2027-02-13", "Saturday 13 February 2027"], ["2027-04-02", "Friday 2 April 2027, 7.30 pm"], ["2027-04-30", "Friday 30 April 2027, 7.30 pm"], ["2027-05-29", "Saturday 29 May 2027"]],j=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Paris'}),n=P.find(p=>p[0]>=j),e=document.getElementById('prochaine');if(n)e.querySelector('b').textContent=n[1];else e.remove();}
+ </script>
+ <!-- premier pas : fin -->
+
  <div class="tab mid red">
   <div class="txt">
    <h2 class="ph">After the audition</h2>
