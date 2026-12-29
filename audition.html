@@ -312,7 +312,7 @@ body.menu #menu li{opacity:1;transform:none}
  @media(max-width:899px){#premier-pas .bande{height:clamp(220px,32svh,300px)}#premier-pas .bande img{height:175%;transform:translateY(-24%);object-position:86% 50%}}
  </style>
  <div class="tab" id="premier-pas">
-  <figure class="bande"><img src="img/trois.jpg" alt="Les étudiants de ACTS sur scène, en vêtements de couleur, adossés à un mur de pierre" loading="lazy"></figure>
+  <figure class="bande"><img src="img/trois.jpg" srcset="img/w/trois-640.webp 640w, img/w/trois-1024.webp 1024w, img/w/trois-1440.webp 1440w" sizes="(orientation: portrait) 100vh, 100vw" alt="Les étudiants de ACTS sur scène, en vêtements de couleur, adossés à un mur de pierre" loading="lazy"></figure>
   <div class="txt">
    <h2 class="ph">Envie d'en savoir plus avant de candidater ?</h2>
    <p class="ph acc" style="font-size:clamp(18px,2vw,22px)">Écrivez-nous, posez vos questions ou venez nous voir danser.</p>
@@ -326,6 +326,7 @@ body.menu #menu li{opacity:1;transform:none}
  <script>
  {const P=[["2027-01-22", "vendredi 22 janvier 2027, 19 h 30"], ["2027-02-13", "samedi 13 février 2027, 19 h 30"], ["2027-04-02", "vendredi 2 avril 2027, 19 h 30"], ["2027-04-30", "vendredi 30 avril 2027, 19 h 30"], ["2027-05-29", "samedi 29 mai 2027, 19 h 30"]],j=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Paris'}),n=P.find(p=>p[0]>=j),e=document.getElementById('prochaine');if(n)e.querySelector('b').textContent=n[1];else e.remove();}
  </script>
+ <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Présentation publique de ACTS", "description": "Les étudiants de ACTS, École de danse contemporaine de Paris, dansent en public. Entrée gratuite, sur réservation.", "startDate": "2027-01-22T19:30:00+01:00", "endDate": "2027-01-22T21:00:00+01:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Le Regard du Cygne", "address": {"@type": "PostalAddress", "streetAddress": "210 rue de Belleville", "postalCode": "75020", "addressLocality": "Paris", "addressCountry": "FR"}}, "image": "https://www.acts-dance.com/img/trois.jpg", "isAccessibleForFree": true, "organizer": {"@type": "Organization", "name": "ACTS — École de danse contemporaine de Paris", "url": "https://www.acts-dance.com/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://my.weezevent.com/resodancer"}, "url": "https://www.acts-dance.com/audition.html", "inLanguage": "fr"}</script>
  <!-- premier pas : fin -->
 
  <div class="tab mid red">
