@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta name="theme-color" content="#000000">
+<title>Ne pas compter mes visites — ACTS</title>
+<style>
+@font-face{font-family:'Syne';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/syne-latin-500-normal.woff2) format('woff2')}
+body{margin:0;background:#000;color:#fff;font:16px/1.5 Arial,Helvetica,sans-serif;display:grid;place-items:center;min-height:100vh;text-align:center;padding:24px;box-sizing:border-box}
+main{max-width:34em}h1{font:500 32px/1.1 Syne,Arial,sans-serif;margin:0}span{display:block;width:60px;height:3px;background:#962015;margin:18px auto}
+#etat{font-size:18px;font-weight:bold}.note{color:#ccc;font-size:14px}a{color:#fff}
+button{font:inherit;color:#fff;background:#962015;border:0;border-radius:999px;padding:10px 22px;margin:8px 0 18px;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<h1>ACTS</h1>
+<span></span>
+<p id="etat">Ce réglage demande JavaScript.</p>
+<button id="bouton" type="button" hidden></button>
+<p class="note">À faire une fois sur chaque appareil et dans chaque navigateur (ordinateur, téléphone…). Le réglage disparaît si l'on efface les données de navigation : il suffit alors de rouvrir cette page.</p>
+<p><a href="https://www.acts-dance.com/">Aller sur le site</a></p>
+</main>
+<script>
+(function(){
+ var etat=document.getElementById('etat'),b=document.getElementById('bouton'),K='umami.disabled';
+ function lire(){try{return !!localStorage.getItem(K)}catch(e){return null}}
+ function montrer(){
+  var off=lire();
+  if(off===null){etat.textContent="Ce navigateur ne permet pas d'enregistrer ce réglage (navigation privée ?).";b.hidden=true;return}
+  etat.textContent=off?"C'est fait : les visites faites avec ce navigateur ne sont plus comptées dans les statistiques du site.":"Les visites faites avec ce navigateur sont de nouveau comptées.";
+  b.textContent=off?'Compter à nouveau ce navigateur':'Ne plus compter ce navigateur';b.hidden=false;
+ }
+ b.onclick=function(){try{if(lire())localStorage.removeItem(K);else localStorage.setItem(K,'1')}catch(e){}montrer()};
+ try{localStorage.setItem(K,'1')}catch(e){}
+ montrer();
+})();
+</script>
+</body>
+</html>
