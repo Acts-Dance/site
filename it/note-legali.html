@@ -299,6 +299,7 @@ body.menu #menu li{opacity:1;transform:none}
  <p><strong>I tuoi diritti:</strong> puoi accedere ai tuoi dati, rettificarli, cancellarli, opporti al loro trattamento, limitarne l'uso o chiederne la portabilità, scrivendo a contact@acts-dance.com. Puoi anche presentare un reclamo alla CNIL, l'autorità francese per la protezione dei dati (cnil.fr).</p>
  <p><strong>Cookie:</strong> il sito utilizza solo i cookie necessari al suo funzionamento; i cookie di misurazione dell'audience o dei social network vengono installati solo con il tuo consenso.</p>
  <p><strong>Misurazione del pubblico:</strong> ACTS conta le visite al sito con Umami, i cui dati sono ospitati nell'Unione europea. Questo strumento non utilizza alcun cookie: registra le pagine visitate, il sito di provenienza, il tipo di dispositivo e di browser e la posizione approssimativa del visitatore. Queste statistiche sono conservate per sei mesi.</p>
+ <p><strong>Assistente per i candidati:</strong> il sito propone un assistente che utilizza l'intelligenza artificiale e che può sbagliare; fanno fede solo le risposte della scuola. I tuoi messaggi transitano da Cloudflare e sono trattati da Anthropic, società statunitensi, per risponderti (legittimo interesse). ACTS non li registra; restano nel tuo browser fino alla chiusura della scheda, e Anthropic può conservarli temporaneamente secondo le proprie regole. Non indicare alcun dato personale.</p>
 
  </div>
 </section>
@@ -409,5 +410,6 @@ if(matchMedia('(pointer:coarse)').matches){setTimeout(()=>hint.classList.add('on
 const keep=()=>m.querySelectorAll('a').forEach(a=>{a.href=a.dataset.f+(location.hash||'')});
 keep();addEventListener('hashchange',keep);}
 </script>
+<script src="/assistant.js" data-api="https://assistant-acts.purple-scene-51ae.workers.dev/" defer></script>
 </body>
 </html>
