@@ -513,6 +513,6 @@ pau.onclick=()=>{run=!run;pau.textContent=run?pau.dataset.p:pau.dataset.r;if(run
 D.querySelectorAll('.flt button').forEach(b=>b.addEventListener('click',()=>{flt=b.dataset.f;dirty=true}));
 new IntersectionObserver(e=>{vis=e[0].isIntersecting;dirty=true}).observe(scn);new ResizeObserver(size).observe(stg);addEventListener('resize',size);if(still)pau.hidden=true;size();requestAnimationFrame(frame);}
 </script>
-<script src="/assistant.js" data-api="https://assistant-acts.purple-scene-51ae.workers.dev/" defer></script>
+<script src="/assistant.js?v=2" data-api="https://assistant-acts.purple-scene-51ae.workers.dev/" defer></script>
 </body>
 </html>

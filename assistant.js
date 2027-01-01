@@ -16,7 +16,7 @@ button,textarea{font:16px/1.4 Arial,Helvetica,sans-serif;border-radius:0}button{
 #o{position:fixed;z-index:9000;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#962015;color:#fff;border:1px solid #fff;border-radius:999px;min-height:48px;padding:0 22px}
 #w{position:fixed;z-index:9001;right:16px;bottom:16px;width:min(400px,calc(100vw - 32px));height:min(640px,calc(100dvh - 32px));background:#fff;color:#000;border:1px solid #000;display:flex;flex-direction:column;font:16px/1.5 Arial,Helvetica,sans-serif;box-shadow:0 12px 40px #0006}
 #w[hidden],#o[hidden]{display:none}
-header{background:#000;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:10px 14px}
+header{flex:none;background:#000;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:10px 14px}
 header img{height:88px;width:auto;display:block}#x{background:none;border:0;color:#fff;text-decoration:underline;min-height:44px}
 header :focus-visible{outline-color:#fff}
 #l{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:14px;display:flex;flex-direction:column;gap:10px}
@@ -24,9 +24,10 @@ header :focus-visible{outline-color:#fff}
 form{display:flex;gap:8px;padding:10px 14px;border-top:1px solid #000;margin:0}textarea{flex:1;min-width:0;height:46px;padding:10px;border:1px solid #000;resize:none;background:#fff;color:#000}
 #s{background:#962015;color:#fff;border:0;padding:0 16px}#s:disabled{background:#767676}
 p{font-size:13px;margin:0;padding:0 14px 12px;color:#333}
-@media(max-width:480px){#w{inset:0;width:100%;height:100dvh;border:0}}
+#w:focus{outline:0}
+@media(max-width:600px),(pointer:coarse) and (max-height:500px){#w{inset:0;width:100%;height:100dvh;border:0;box-shadow:none}header{padding:8px 14px}header img{height:72px}}
 </style><button id="o" type="button"></button>
-<section id="w" role="dialog" hidden><header><img alt="ACTS, École de danse contemporaine de Paris"><button id="x" type="button"></button></header><div id="l" aria-live="polite"></div><form><textarea id="q" dir="auto" maxlength="1500"></textarea><button id="s"></button></form><p></p></section>`;
+<section id="w" role="dialog" tabindex="-1" hidden><header><img alt="ACTS, École de danse contemporaine de Paris"><button id="x" type="button"></button></header><div id="l" aria-live="polite"></div><form><textarea id="q" dir="auto" maxlength="1500"></textarea><button id="s"></button></form><p></p></section>`;
 const $ = s => R.querySelector(s), w = $("#w"), log = $("#l"), q = $("#q");
 $("#o").textContent = T.b; $("#x").textContent = T.x; $("#s").textContent = T.s; $("p").textContent = T.n;
 q.placeholder = T.p; q.setAttribute("aria-label", T.p); w.setAttribute("aria-label", T.t);
@@ -40,7 +41,17 @@ function fill(el, text) {
 }
 function bubble(c, t) { const d = document.createElement("div"); d.className = "m " + c; d.dir = "auto"; fill(d, t); log.append(d); log.scrollTop = log.scrollHeight; return d; }
 bubble("a", T.h); talk.forEach(m => bubble(m.role === "user" ? "u" : "a", m.content));
-const open = o => { w.hidden = !o; $("#o").hidden = o; if (o) { $("#x").parentNode.querySelector("img").src = LOGO; log.scrollTop = log.scrollHeight; q.focus(); } else $("#o").focus(); };
+/* téléphone : la fenêtre suit la partie visible de l'écran, pour que le bandeau reste en haut quand le clavier s'ouvre */
+const vv = window.visualViewport, petit = matchMedia("(max-width:600px),(pointer:coarse) and (max-height:500px)"), souris = matchMedia("(hover:hover) and (pointer:fine)");
+const fit = () => {
+  const plein = !w.hidden && petit.matches;
+  document.documentElement.style.overflow = plein ? "hidden" : "";
+  if (plein && vv && vv.scale < 1.05) { w.style.top = vv.offsetTop + "px"; w.style.bottom = "auto"; w.style.height = vv.height + "px"; log.scrollTop = log.scrollHeight; }
+  else w.style.top = w.style.bottom = w.style.height = "";
+};
+if (vv) { vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit); }
+petit.addEventListener("change", fit);
+const open = o => { w.hidden = !o; $("#o").hidden = o; if (o) { $("#x").parentNode.querySelector("img").src = LOGO; fit(); log.scrollTop = log.scrollHeight; (souris.matches ? q : w).focus({preventScroll:true}); } else { fit(); $("#o").focus({preventScroll:true}); } };
 $("#o").onclick = () => open(true); $("#x").onclick = () => open(false);
 w.addEventListener("keydown", e => { if (e.key === "Escape") { e.stopPropagation(); open(false); } });
 for (const t of ["touchstart", "touchend"]) host.addEventListener(t, e => e.stopPropagation(), {passive:true});
