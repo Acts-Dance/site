@@ -13,7 +13,8 @@ R.innerHTML = `<style>
 *{box-sizing:border-box}:host{all:initial}
 button,textarea{font:16px/1.4 Arial,Helvetica,sans-serif;border-radius:0}button{cursor:pointer}
 :focus-visible{outline:3px solid #962015;outline-offset:2px}
-#o{position:fixed;z-index:9000;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#962015;color:#fff;border:1px solid #fff;border-radius:999px;min-height:48px;padding:0 22px}
+#o{position:fixed;z-index:9000;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));background:#962015;color:#fff;border:1px solid #fff;border-radius:999px;height:34px;padding:0 13px;font-size:13px;line-height:1}
+#o::after{content:"";position:absolute;inset:-6px}
 #w{position:fixed;z-index:9001;right:16px;bottom:16px;width:min(400px,calc(100vw - 32px));height:min(640px,calc(100dvh - 32px));background:#fff;color:#000;border:1px solid #000;display:flex;flex-direction:column;font:16px/1.5 Arial,Helvetica,sans-serif;box-shadow:0 12px 40px #0006}
 #w[hidden],#o[hidden]{display:none}
 header{flex:none;background:#000;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:10px 14px}
